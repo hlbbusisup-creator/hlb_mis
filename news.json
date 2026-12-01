@@ -1,24 +1,45 @@
 {
   "news": [
     {
-      "title": "HLB바이오스텝, 자회사 HLB바이오코드 흡수합병 의결… 내년 2월 2일 합병 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kS2dXZWRZOGRmb3BhSEtCU1lNSmdPY2I2Q0N1alZBb3o2YVlVQ2huSVptMlJjMVVXbzBvQkt5NXF4YnpyRm5vM3F0WGtjajFnYlMweENmZ3A2cEdWVEppb0txTXBVUzgtRXl5eXJB0gFuQVVfeXFMTWRLZ1dlZFk4ZGZvcGFIS0JTWU1KZ09jYjZDQ3VqVkFvejZhWVVDaG5JWm0yUmMxVVdvMG9CS3k1cXhienJGbm8zcXRYa2NqMWdiUzB4Q2ZncDZwR1ZUSmlvS3FNcFVTOC1FeXl5ckE?oc=5",
-      "source": "머니투데이",
-      "pubDate": "2026-11-30T09:31:04+00:00",
+      "title": "HLB이노베이션, 성평등가족부 장관상 수상...근무환경 개선 성과 인정 - 뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MSkxEV2J5Vk05WWdRaDVlMTJGTGkxRXpuUGlpdGZwZFJOQ3o4am1EeERNTi0xN2NjRkJBdWZiTDhGQmJUNEZhRndqUmZKcEJDUzY1VlNPT19BejNkRXc?oc=5",
+      "source": "뉴스투데이",
+      "pubDate": "2026-12-01T06:16:00+00:00",
+      "query": "HLB이노베이션"
+    },
+    {
+      "title": "FDA 4수 결과에 합병 운명도 걸렸다… HLB, 생명과학 합병 재도전 속내는 - IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9STzIzdUFrTHlXSHlpdEU1R3JQQ0dYNE9QLXM4TzB3LWJPMFdKR1M5ZnNPeHY0WGVzOEZPWXhaN2p0anQ2VWRjS0hXdE9ZeV9TcDNpTVRRWVMzM0ZGUmZFWUxfM3RSQlUzWE1ibExsblXSAXRBVV95cUxPLWVvZnZ3OXJRNGlwVjBDbGVRTnE3YUFROS0zV0R3VE90QkNndC1IQ2w2UjlDVGkxUlNBNWsyQ3JoU2ZiX0pJamQ2NWcwYkotUm9mVFcyWVVrUXllWlRJLW5EdVBISkJUZmVrU0tDVXRDTXB1VA?oc=5",
+      "source": "IT조선",
+      "pubDate": "2026-12-01T02:20:48+00:00",
+      "query": "HLB 신약"
+    },
+    {
+      "title": "HLB바이오스텝, HLB바이오코드 흡수합병…비임상시험 사업 통합 - 파이낸셜포스트",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sVGhJUlR0UXdsNmJwLW52dFl2SzVINTNQYkF3VkFOSkVHbnRyT3JNQ2pxNE41QldXNGc2NUdheXc5cURCbG1kUFloa0xLX1l5VnlDbFBrOWt6NFpFdlFfdDhGeW1pdEpDQnZTRUpxOEdsN3FE?oc=5",
+      "source": "파이낸셜포스트",
+      "pubDate": "2026-12-01T00:47:43+00:00",
+      "query": "HLB 임상"
+    },
+    {
+      "title": "HLB바이오스텝, HLB바이오코드 합병 - 뉴스타운",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fbloxNExKRmlvY1FwSWF5X0FhMm8tZmkwYVR3OFJDSzB4cjVBdG5yaUhiZ3pOTmRpU2RqZUtEYzN1QXVJSDc5NUJLZHh2QjhUMEhGbGhIY29sb25QUDJlSm12WThuNXROQXM0Qm9n?oc=5",
+      "source": "뉴스타운",
+      "pubDate": "2026-11-30T23:21:28+00:00",
       "query": "HLB바이오스텝"
+    },
+    {
+      "title": "‘리보세라닙’ 美 허가 심사일, 주식매수청구 기간과 겹쳐…HLB 합병 변수로 - 쿠키뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCYjZwQ2REeEpRTC1hSG1YaVhFaE8wX3FNQVlWbWFQNm5lMTFTd2NlY2xycHJDMXRySHRZSG40b2RrRW5jT0tMSnk4eXZlYzZFTjFmUFplUmZWanpVR080bWJUZw?oc=5",
+      "source": "쿠키뉴스",
+      "pubDate": "2026-11-30T12:10:17+00:00",
+      "query": "HLB 신약"
     },
     {
       "title": "HLB바이오스텝, 자회사 인수…\"비임상 CRO 역량 강화\" - 비즈워치",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCV3A0N2U0a1FoTXJyX2R4U0R0VjdGOXNmLXVnb0g4Z1hXZjdvdG5QbkRwWWUxQWtzUGRNZ19vLTVYZkZvOTJCQXU1RDlYcGtmTXhseFNsVWlBWVJzZDVOZENnNWVaOGQzNFVteDhHQQ?oc=5",
       "source": "비즈워치",
       "pubDate": "2026-11-30T07:45:02+00:00",
-      "query": "HLB 신약"
-    },
-    {
-      "title": "‘리보세라닙’ 美 허가 심사일, 주식매수청구 기간과 겹쳐…HLB 합병 변수로 - 쿠키뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCYjZwQ2REeEpRTC1hSG1YaVhFaE8wX3FNQVlWbWFQNm5lMTFTd2NlY2xycHJDMXRySHRZSG40b2RrRW5jT0tMSnk4eXZlYzZFTjFmUFplUmZWanpVR080bWJUZw?oc=5",
-      "source": "쿠키뉴스",
-      "pubDate": "2026-11-30T03:10:17+00:00",
       "query": "HLB 신약"
     },
     {
@@ -36,41 +57,6 @@
       "query": "HLB 신약"
     },
     {
-      "title": "진양곤 의장, 올해 HLB이노베이션 43만주 장내 매수 - 약사공론",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfVFNUNy1SSmhUdjJBeDlNUFI5OEJ3QlE1Rzh6MXdQcWR6dWp1R0s4dExmeG1SOU4zQjJERFhOanBGT0JkbFY2WnlrcW5XVzg4alVxNm1WRmJHdnRiUkFzZHZrQjFmQTBYSFVwcg?oc=5",
-      "source": "약사공론",
-      "pubDate": "2026-11-27T08:49:08+00:00",
-      "query": "HLB이노베이션"
-    },
-    {
-      "title": "HLB·생명과학 합병, 보유주식 77% 담보·예탁…자기주식 전환 변수 - 메디코파마",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBSmNLalBkNUQxTFJVMXBuXzZ5eno2amZRZHpldlpMMC1YRU5SSFFkLTlJMUJqdXpwclU4NXQ1alJWdFllejUxZjRiaGg4Z0RWcjhJYjFaQlNPMjItczVTUTlqSmpXV3lleWpFMXZ2aFJXUQ?oc=5",
-      "source": "메디코파마",
-      "pubDate": "2026-11-27T08:16:42+00:00",
-      "query": "HLB 계약"
-    },
-    {
-      "title": "HLB제넥스(187420) : 씽크풀 - ThinkPool",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jeFVxTGhMOTFhbkZqNk1xcUQwamFyckg0NzJRNzJzQm5wVlN3VU5YcTlkdm9jQjNGeXkxTy1EbVkzYzN0ZDNXZEFaaw?oc=5",
-      "source": "ThinkPool",
-      "pubDate": "2026-11-26T08:00:00+00:00",
-      "query": "HLB제넥스"
-    },
-    {
-      "title": "[속보] HLB \"FDA 심사 결과 무관 … HLB생명과학과 합병 필요\" - 뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43UzdVU0F5a0FKazR4TFpncUhjWkdKVllDZ1ZqZFpsSWthTWFHRkxvaW03eGlMYVl4cXVBelJ0S1dLMjU3Z3Ewd05MV0VqY1FHNlBPdHd6U2Nrck9tYVlkemY4VUFMZHh4a01CbWxOd3lZYVNrSi1ZRTdRSdIBgAFBVV95cUxPYmZIaFc2NS1sYXZQNlAwaGM3SGM3WjBDeE85dS1IUFJ1Q2lpTWVOZWh1bXU0c19BUHJOdmJHRXR2dnpLcnFqOGhaOVNqMlBxS3JhNlE5d01LaWpMMGlnS1Y0TGRSSWhlQTJWdndnOWxCc0VxdWUydjdVcnQzRXZzRQ?oc=5",
-      "source": "뉴데일리 경제",
-      "pubDate": "2026-11-26T01:47:00+00:00",
-      "query": "HLB FDA"
-    },
-    {
-      "title": "[HLB 인사] HLB셀 'R&D→사업화' 속도…이지환 대표, 76일 만에 부사장 승진 - fetv.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yYnRjdlhHQUJDcGgzZldPbE9RdDU1SXRMQk5uWFJCdVpFT2RVXzJIWGdhc3lzV1JZdjVoazk2Q0ZheVVnRzgtRi1lalkzQXZSTUI2Vy01VVNaWmloc0E2dllfaXloX2F2?oc=5",
-      "source": "fetv.co.kr",
-      "pubDate": "2026-11-25T22:00:00+00:00",
-      "query": "HLB셀"
-    },
-    {
       "title": "HLB셀, 수술용 지혈제 '블리픽스' 보건신기술 인증서 획득 - 머니투데이 - 머니투데이",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0TWNvaGFka2JRTHRDNWY4c000OXdIVGRGZi15UG1xZVJyWHVnZ1YxREhuZGpNVzJaTGdtSXEtYnU5SUNrZ1c0YjZhZWU3SHJKRzNsbTFFNExvN0h1MUpxWU5GaERWY3BL0gFuQVVfeXFMTzhjWWhabkVHcGZJc3Z1WHl1dzYwRC1rWXBjTjZHRjQ4azhRUnVIS1RpbW1aclF6VnJNSGtyWGlpcHVJdmZ1VFJ1a1k0Z3VhT3JoZGhxRjhBVGd6eFNVb2dseUJOQWx5QnVEcy1WZFE?oc=5",
       "source": "머니투데이",
@@ -85,6 +71,6 @@
       "query": "HLB제약"
     }
   ],
-  "fetchedAt": "2026-11-30T15:58:10.129658+00:00",
-  "count": 12
+  "fetchedAt": "2026-12-01T06:44:35.737329+00:00",
+  "count": 10
 }
