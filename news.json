@@ -1,10 +1,10 @@
 {
   "news": [
     {
-      "title": "HLB파나진, ‘AI 가상 염색’기술 '아론티어'와 공동 출원...AI기반 조직 분석 기술 확보 추진 - 팍스경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xb0RBMUhLYXNEUHJpOHhMTGIzWFVVSTVaQjR1MzEwUUFsUDd5ZXYyem5GWWZlUzNNbTF3RGhDVEcxOHpDNElnT3VkZUw5VG5MSEtQRXpwNml5czRmalNBRUUxZzQ4MWc?oc=5",
-      "source": "팍스경제TV",
-      "pubDate": "2026-12-05T00:19:32+00:00",
+      "title": "HLB파나진, 아론티어와 'AI 가상 염색' 기술 공동 특허 - 아시아타임즈",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEUTc4TnNkeDJIRTJWQnZ5dl8zOE5iYlNMZGFvUHVmNGZOXzZreVJTWmdYQlRfS0gtVG5xR2dHVnRCSk5yQngwUm1yYUNiSDh3eUZ6ZHN3QXVYMzE4ekE?oc=5",
+      "source": "아시아타임즈",
+      "pubDate": "2026-12-05T10:52:30+00:00",
       "query": "HLB파나진"
     },
     {
@@ -20,6 +20,13 @@
       "source": "딜사이트",
       "pubDate": "2026-12-04T03:30:26+00:00",
       "query": "HLB 신약"
+    },
+    {
+      "title": "HLB파나진·아론티어, 'AI가상염색' 기술 공동특허 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tdDNYTGlkWmloOXhaOXZmdGZ4SjZuNVg1VXM1dHZUb1Iwano0aXFwZHg1Q0gwenhBOHF3SFdQWlppOUd3eDdScjJwYllJS1ZUZU02V1pRS19VM05MUFNqVtIBeEFVX3lxTE12ZFVBX2EtZG9WOWwzUUh6YUlGazhoWmdOVDBuZVlXcFNiczZyLUZFYUNBc1VVYm4zb3c0djlBcElXbzlYMmpMVW5oM3k4bmpIQW05NVl6RWFBbjl6bXBicm52eDRYcEY5MXlIZF8ydmZkM3BMdDZtRQ?oc=5",
+      "source": "뉴시스",
+      "pubDate": "2026-12-03T23:50:11+00:00",
+      "query": "HLB파나진"
     },
     {
       "title": "HLB제약, 카카오톡 전용 '콴첼 MSM 기획세트' 출시 - 약업닷컴",
@@ -57,6 +64,13 @@
       "query": "HLB펩"
     },
     {
+      "title": "HLB바이오스텝, 바이오코드 흡수합병…비임상 사업 통합 - Daum",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2ckxZOG9OcTlxY05YTUxubUZsUGJrQklSZnIzOWRydFhZbTRqdkR1Vkg5dkRqSjNrYmk3bkxzVU1JeXUxZDFnTHQtUQ?oc=5",
+      "source": "Daum",
+      "pubDate": "2026-11-30T07:49:47+00:00",
+      "query": "HLB 임상"
+    },
+    {
       "title": "HLB·HLB생명과학 합병, 주주 투자환경에 미칠 효과는? - 한국금융신문",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VRll1dE9MTW1jaGhzU3V4aUJKRXBBOEs4VHFDaUFqN2Q2YTN4VVg5X3lqWmIwT2xfakpYdWg4U2xaekxTSG1meTJwWGpONk1GaV9QTzdPY0xQODJrZXM3WXB1TklXc0tDYUNhVTR0bTJwSjNybTkyUEF3?oc=5",
       "source": "한국금융신문",
@@ -64,6 +78,6 @@
       "query": "HLB생명과학"
     }
   ],
-  "fetchedAt": "2026-12-05T03:36:56.281413+00:00",
-  "count": 9
+  "fetchedAt": "2026-12-05T12:39:44.726791+00:00",
+  "count": 11
 }
