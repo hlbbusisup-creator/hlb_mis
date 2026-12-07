@@ -1,6 +1,13 @@
 {
   "news": [
     {
+      "title": "'FDA 허가 자신감' HLB…못했던 계열사 합치기 '일사천리' - 비즈워치",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzb1VyanF1bWt2QkdSbHhCWTAtRHJZc2ZWbk1iQk04OXF3N1UwTWlENVdDUDZ4c0NKcWRLRlN4M21mRi12Ym5LQUVqYS13ZDhFSTZTQmRrOE1uWTB5MEVZR0hHZ3NMMERFV3N5dV9WTQ?oc=5",
+      "source": "비즈워치",
+      "pubDate": "2026-12-06T22:30:03+00:00",
+      "query": "HLB 신약"
+    },
+    {
       "title": "HLB제약, 1200억 규모 주주배정 유증 - 이투데이",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wZ0RnUzA0eWF4MWMxT04waVk3bndmWnB3MW9QNUdUdlJMbU1qbm9wTWFqblpGQVBuSmYxLTB2RmNEZGUzQzVBbmJNNTEzX2RiR2xMd0l3ZjVOUFQ1Wk1KVVBlYXlSZ09j?oc=5",
       "source": "이투데이",
@@ -8,32 +15,18 @@
       "query": "HLB제약"
     },
     {
-      "title": "HLB파나진, ‘AI 가상 염색’기술 '아론티어'와 공동 출원...AI기반 조직 분석 기술 확보 추진 - 팍스경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZGZMaXRNek9GZVh1aDZPQUQxZjN4dm9PZ0Zfd21oT0NfVVVTSnBXX2p2a1NiQjJ5bXJYSFA1UU9PSVZSTVQyZlotRFdtVHZBOFFjUUJvU3d3cGEzUHlqTjhHb2V6WGF5?oc=5",
-      "source": "팍스경제TV",
-      "pubDate": "2026-12-05T00:19:32+00:00",
+      "title": "HLB파나진, 아론티어와 'AI 가상 염색' 기술 공동 특허 - 아시아타임즈",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEUTc4TnNkeDJIRTJWQnZ5dl8zOE5iYlNMZGFvUHVmNGZOXzZreVJTWmdYQlRfS0gtVG5xR2dHVnRCSk5yQngwUm1yYUNiSDh3eUZ6ZHN3QXVYMzE4ekE?oc=5",
+      "source": "아시아타임즈",
+      "pubDate": "2026-12-05T11:03:43+00:00",
       "query": "HLB파나진"
     },
     {
-      "title": "HLB파나진, 병리 이미지에 AI 접목…암 연구∙신약개발 지원 영역 넓힌다 - 한국면세뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GUlpjZVd0bWxlRjhLMTVteVpxYTNuZWc0M3pEQ1RxQ05JZGJzNGdZSTdsZFRxT0plSVA4U0NxY0NiQmFvTmxfRXpGVkJpdDFtNXVpaDFMaHJFZS1SNkZUYVhBdXBXMzgxQ2c?oc=5",
-      "source": "한국면세뉴스",
-      "pubDate": "2026-12-04T04:22:05+00:00",
+      "title": "HLB, '리픽투' 美 출시 임박…선제적 상업화 전략 결실 : 네이버 블로그 - Naver Blog",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUkxRmJ0UFhDQzlWWElkMG1KNkU1M2t4LVdPNlIyZ1NaZVJqNEVRY29PTVhJMDhNcFRNNWNwZVRjSE9YNE0yZ1pLY3o0X3Z6RkphbXhCdERVeTktQVBXbExnS2FYaU9lM2JpWktJd3daU3dCTDhQWmduMElzek1GWGtPQWI2SGQ0M1ZFNkd6SQ?oc=5",
+      "source": "Naver Blog",
+      "pubDate": "2026-12-04T07:39:00+00:00",
       "query": "HLB 신약"
-    },
-    {
-      "title": "HLB, '리픽투' 美 출시 임박…선제적 상업화 전략 결실 - 딜사이트",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wWXU2Nng0RmtLSWFIR1EyRnhSN2MzQV9IWG5GT3pLbHZmd211eW5yTVdxVmlMdHBvbF9Uek92c1FLSE96MmJzVjQ1QXZUTGc?oc=5",
-      "source": "딜사이트",
-      "pubDate": "2026-12-04T03:30:26+00:00",
-      "query": "HLB 신약"
-    },
-    {
-      "title": "HLB제약, 카카오톡 전용 '콴첼 MSM 기획세트' 출시 - 약업닷컴",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPenE3cFBvUWdKVm1MNFFaN1pER09qMld1UW5waTA0TzZlSS15SXE4UVhZSm55Tzg1cWlGWW9PSkJDcjlVZExicWlkVnpYT2V4Q0Jqem5sdWk3eWJxWWViU2JDSkQ0cFVvVGVuWnJfWURrNmxhWTMxRkpqS19xYlZBUnZWUFJuODVxYkFwN2h2MldfSjFXRjl0RWNCVXBuUQ?oc=5",
-      "source": "약업닷컴",
-      "pubDate": "2026-12-03T20:16:34+00:00",
-      "query": "HLB제약"
     },
     {
       "title": "HLB바이오스텝 “비임상 역량 통합해 글로벌 경쟁력 강화” - 에너지경제신문",
@@ -64,6 +57,6 @@
       "query": "HLB바이오스텝"
     }
   ],
-  "fetchedAt": "2026-12-06T18:54:29.794042+00:00",
-  "count": 9
+  "fetchedAt": "2026-12-07T01:08:58.590768+00:00",
+  "count": 8
 }
