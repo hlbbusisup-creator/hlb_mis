@@ -1,11 +1,18 @@
 {
   "news": [
     {
-      "title": "[바이오 나우] HLB그룹, 탄탄한 내실 구축 '드라이브' - ER 이코노믹리뷰",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FYjd4QXZKdEZWeTNGZEdfME9UWVdzSFJxdUZsUUNnNEMtSTRZLUl0SzRxMjVBcUVkS2lYR0N4ZG00Y0ZqQ24tT0lkaUR1WDZfSUs5QlpBRmU2cnBBWm5maEt4X0taa2E4eHcwUg?oc=5",
-      "source": "ER 이코노믹리뷰",
-      "pubDate": "2026-12-08T21:00:00+00:00",
-      "query": "HLB 신약"
+      "title": "HLB펩, 전환사채 9억 원 만기 전 취득…조기상환청구권 행사 - 파이낸스투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxT3UzRzhUTzdIMWZmZEtyV2lLYWtPai1qQjFDb2diUmFVTnduQlh3bGxkZmY0bm5NR2lNbmMtaEItRXp0QmU0ejZVUUFPN1NpZ0pJRUdHNkgyRDBYWjhHR25rWG1BLWw3OE1B?oc=5",
+      "source": "파이낸스투데이",
+      "pubDate": "2026-12-09T07:30:40+00:00",
+      "query": "HLB펩"
+    },
+    {
+      "title": "HLB생명과학, 지분 362억에 팔고 사흘 뒤 360억 신주 샀다…계열사 '지분 맞교환' 논란 - 센트럴경제",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiWkQzOGJVTWdZMG9DRGtmT2t1bHBDSDBKUUJxT2dVckVzZTNBTVB6bHlma1VDLTU5OWhJdjlkaXpHaGxXTnRHbmJCYmowY2hNTWtrdVNWRXdnSkJrZ2VuMS0yLWdmMnfSAWpBVV95cUxOVWdsd1c4WXNyeFlaUXRwdHpsRVY4eUM2YUFnclVNNl9FV1YtNFpTSzlENmh4UVVkQmRBRXpLaUgzc1g5VkhfejNNOHotMTh5OEZQS2R6aUVHX3RFck95WkQxaFZObHRmaF9n?oc=5",
+      "source": "센트럴경제",
+      "pubDate": "2026-12-09T07:02:50+00:00",
+      "query": "HLB생명과학"
     },
     {
       "title": "[COVER STORY⑥ COMPANY]HLB바이오스텝, 대체시험 포함하는 임상 설계 가능 “내년 서비스 시작해 점차 확대” - 한국경제",
@@ -36,10 +43,10 @@
       "query": "HLB 신약"
     },
     {
-      "title": "HLB파나진, 아론티어와 'AI 가상 염색' 기술 공동 특허 - 아시아타임즈",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEUTc4TnNkeDJIRTJWQnZ5dl8zOE5iYlNMZGFvUHVmNGZOXzZreVJTWmdYQlRfS0gtVG5xR2dHVnRCSk5yQngwUm1yYUNiSDh3eUZ6ZHN3QXVYMzE4ekE?oc=5",
-      "source": "아시아타임즈",
-      "pubDate": "2026-12-05T11:03:43+00:00",
+      "title": "HLB파나진, ‘AI 가상 염색’기술 '아론티어'와 공동 출원...AI기반 조직 분석 기술 확보 추진 - 팍스경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZGZMaXRNek9GZVh1aDZPQUQxZjN4dm9PZ0Zfd21oT0NfVVVTSnBXX2p2a1NiQjJ5bXJYSFA1UU9PSVZSTVQyZlotRFdtVHZBOFFjUUJvU3d3cGEzUHlqTjhHb2V6WGF5?oc=5",
+      "source": "팍스경제TV",
+      "pubDate": "2026-12-05T00:19:32+00:00",
       "query": "HLB파나진"
     },
     {
@@ -48,15 +55,8 @@
       "source": "딜사이트",
       "pubDate": "2026-12-04T03:30:26+00:00",
       "query": "HLB 신약"
-    },
-    {
-      "title": "HLB이노베이션, 5% 무상증자 결정…주주친화 경영 강화 - 대한경제",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJMVBQLWQ1ZEtJRV9TV2ZTeV9FckM4eExLMnlrTnlNZm14OXpLXzZNOGxOZFYzR2RNRmdxMmphTVhsSFR3blRvVWVtLVYwWlo4ZW5ZVjRMTGYzdWhxOHZZdjFzT0Z5MHdFUmFfc3ptWDF2cEE?oc=5",
-      "source": "대한경제",
-      "pubDate": "2026-12-03T06:28:47+00:00",
-      "query": "HLB이노베이션"
     }
   ],
-  "fetchedAt": "2026-12-09T06:56:44.564607+00:00",
+  "fetchedAt": "2026-12-09T22:20:10.236644+00:00",
   "count": 8
 }
