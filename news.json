@@ -1,5 +1,111 @@
 {
-  "news": [],
-  "fetchedAt": "2026-12-15T03:34:19.746060+00:00",
-  "count": 0
+  "news": [
+    {
+      "title": "HLB이노베이션 자회사 베리스모, 이중표적 KIR-CAR 전임상 성과 공개 - 한국금융신문",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RX0FfQm9teURlSVRqN3IxRGd2YUpIU1djZF9ZYi0wOE5BOExrNERud1lzd0RuZFlrVmdRc2JxSEZ0bEpMRnhkMFRqckx3T2lKNHk5UDF0MkY5dWREVjZyUGZtZU5TOENHN0UtZjQyX3BjVVNGemp1QmlDVGE?oc=5",
+      "source": "한국금융신문",
+      "pubDate": "2026-12-15T23:48:32+00:00",
+      "query": "HLB이노베이션"
+    },
+    {
+      "title": "“기존 CAR-T 치료 환자도 완전반응”…HLB 차세대 치료제 임상 주목 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92MzdVUlZ1RkZNV193SFRaMHFFeXdaZnViaEYxNlU4WkV6dHI1cGZETzBiUFlzUV9yTjhkMTNxZklTc2VnQnd4NUtleDU5QQ?oc=5",
+      "source": "매일경제",
+      "pubDate": "2026-12-15T23:47:08+00:00",
+      "query": "HLB 임상"
+    },
+    {
+      "title": "HLB바이오스텝, 18일 합병 주주간담회 - 비건뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45ajNWaFBReWZIZE9hOEZsQUdNejF4eGNrdjN1U2JzenBkX1l3SzFmUk1Wa2RlUjVZeVFuZTVmVmg1U1F0aHJPY0pULThnUlRaSnA4T1lEWXNLZEVLLVZuREZNWmM3dw?oc=5",
+      "source": "비건뉴스",
+      "pubDate": "2026-12-15T18:51:44+00:00",
+      "query": "HLB바이오스텝"
+    },
+    {
+      "title": "CG인바이츠, 前 HLB그룹 CTO 한용해 사장 영입…\"신약개발 가속화\" - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9udC1NQ05Yd3BYQ2daVGdiZG1iSDBoSjc2XzZ6YjVQSERtMU4tdm9lSTV6ckhVbGU5dksyTUdSQkRwMjNqcEQwNGZMeEJ0VUNfWk14aXFXZk53eEQ5M3lubDB1UEp3dnVP0gFuQVVfeXFMUF8xYnA3RVhDQ0xOOC1MR1BuTVpuUUw0MmpLVUp0UGRlNWtCdy1vSjJMSVFvb3hkRG10dEpocVh6ZkdRZ1hRa3JyX2dvUXVsSFpaeGRQMDlYQXVydmJLSjlGcWRiSll1NFFFeWVJMlE?oc=5",
+      "source": "머니투데이",
+      "pubDate": "2026-12-15T14:37:14+00:00",
+      "query": "HLB 신약"
+    },
+    {
+      "title": "대전대·대전권대학 산학협의체, HLB파나진과 업무협약 - 금강일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXYS1zczBzNFVJSEp6dTJpd2ZoNGhQUk94N3Q1bkVqZExmWlJZXzdKUnRCdnFXQ0NuV0h3Z2ZJRXhpamhiTWRGNGtrTFVocFB2YktMbksyTjdsdG9kWkp0eEtCSkRUXzB4U2c?oc=5",
+      "source": "금강일보",
+      "pubDate": "2026-12-15T06:22:18+00:00",
+      "query": "HLB파나진"
+    },
+    {
+      "title": "FDA 제조실사 마친 HLB 간암신약 - 중소기업신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55elduNXR5ektyN3U2b3VRMU45VVF0MFdYOVRKRDQyeGlsT29jQ0s4QmRQX2piWEp4QVFIdnEyb3ZybU9HdmRXblBPb3l3ak5uZ21hRHA5MnpUbEJNNklNbWFTVXBJQV9RelAxY2J3?oc=5",
+      "source": "중소기업신문",
+      "pubDate": "2026-12-15T01:31:48+00:00",
+      "query": "HLB 신약"
+    },
+    {
+      "title": "HLB·생명과학 합병 재도전…금감원 제동에 주주 반발, 재무 부담까지 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXh2TVV1VGVXYnU5YS1VX2lDUGtEMC1yNjJNUTBmOXdwRXBkU0NiN3RVbGgySVJVWUhscUJQNkk5bk9Lend1V3ItTmhaQjd3UGx6MXp0TFc4NE8tZ1VLTXZZaTlKVzdEVzdvMHlfd0oxdS1IVEZiVENNYU5odmNLOWl6NGdDaEHSAZsBQVVfeXFMT0xHWFdESGYzN1ppSTFqUkJzeFh0eVBUZUw5djZObXl0QXY4c2VYU0w2MEI1SW9iSXRuUzBKVndtRnJldnVidFIwNGQ5NlhybUhJTEoyOEFZV2ItSzBqVkxYeW9pRVI0d1lOV1VVU0lmT0dBR0xxV3kxSVprS3BxZ3cxNV9IU3ozMno0eGRGeVo2NnI5OGpvWEN2Zkk?oc=5",
+      "source": "Chosunbiz",
+      "pubDate": "2026-12-14T21:04:35+00:00",
+      "query": "HLB 계약"
+    },
+    {
+      "title": "HLB이노베이션, 혈액암 CAR-T 임상 1상서 객관적반응률 85.7% - 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrYl9sMWNfcXc1ZjVDYnRMOWl5Z0NkVW9iOXRDeXFtNTFOQTl6UjRaV2QybUU3UTFZY0pwY212X2owRllKTTBUYk1jUnpDaGU4LV82ckNWWkcyYlZBcDgyYTZiWVM?oc=5",
+      "source": "서울경제TV",
+      "pubDate": "2026-12-14T07:55:53+00:00",
+      "query": "HLB 임상"
+    },
+    {
+      "title": "HLB생명과학, 조직은행 허가 취득…인체조직 이식재 사업 확대 - 약업신문",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTBxSlMzMjUtb1FhRzh3QXRMOEJHUDJHOTJNTEhvNHhXUzM5eXFNUWlhOHo5QW42NldPUjZHS1dvR0NWdi1WWjBacHVNcFhVbGxzTmljM2VVdTMxVk84Ml80RGlySThPM1FaUUlXd1gwZk1UUk5ZZlFVUXE0Y0JYU0tJSElzM1AzWlcwTVRYM3ZycWhkaEtNclF5aXZlSVhhSVI5c3hRTkIwQ1NSSGE4TlZqV05yd1FVQUgtYjJyaWxQUW1HZ1pJeDR3?oc=5",
+      "source": "약업신문",
+      "pubDate": "2026-12-12T23:54:57+00:00",
+      "query": "HLB 허가"
+    },
+    {
+      "title": "HLB '리픽투' 美 특허 2건 등재…2041년 만료·5년 독점권 확보 - 메디코파마",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5R3pMbmJJSVNDNEJYVzN4cmRJWkw0WVJQSkszYU0waVRmdWFMWndrZ3YyNDRQR09kV3dzd205S3dvdkYwLXdSRUg3WjVwRVE5RnQ3VUZldmFJbndTQVE4S3pLT2l3ZHhWdXRXYU5INkRmQQ?oc=5",
+      "source": "메디코파마",
+      "pubDate": "2026-12-11T23:05:00+00:00",
+      "query": "HLB FDA"
+    },
+    {
+      "title": "HLB바이오스텝·HLB바이오코드-클립스비엔씨, 비임상·임상 협력 - 약업신문",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN3BfVE9DT0hGdXBmX2JRTU55QlpEUkhLdTh6MmRKb25ocmk2M0ZqcjMzTTZFVlY3b2puVGJtaE1mbXJybWdONEwwWmF1S2lNRkNHSEIwaUFlYmZDb1p5WkNQVlBJTEd0MGtFQ3ItRlJBc2lRR1pNbTJ6RFhPNXZLNkZjc0N0Z0hmbUZEaWpZN3lpaThqa0Z5VncwaDg2dTA?oc=5",
+      "source": "약업신문",
+      "pubDate": "2026-12-11T19:14:38+00:00",
+      "query": "HLB바이오코드"
+    },
+    {
+      "title": "HLB셀, 분말형 지혈제 ‘블리픽스’ 보건신기술 인증 획득 - 약업신문",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZndBVXpaOFJ1WXJmT0RMT2cwTllUZmpLcDV3VUF6dTVrUVlRVWNsMnh5WXhSaG45MG9Yc2FNbThxamVqVklMNzRoSExRZm5faWdFU3YzNGxORlFsTnVXT1dydzhNemJ6bzR3VWp4S2JzRkNpcnJrYzdoUy1XbWRPT1lBNU5BaTFNbGFOcVh4OGlBaXh2LUhfMUJhajQ?oc=5",
+      "source": "약업신문",
+      "pubDate": "2026-12-11T14:56:35+00:00",
+      "query": "HLB셀"
+    },
+    {
+      "title": "[제약+] HLB제넥스, ‘700만불 수출의 탑’ 수상 外 - DealSite경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QWXBqZkExZWlLUkZlYUdISjdmMURDMndhQ0ViWXJVX25jRlNMQml0RG5PaVlicE1LUWlZNkhmU1NJcVVMaWlBTmZRTWNfSVNGRWpsb1pR?oc=5",
+      "source": "DealSite경제TV",
+      "pubDate": "2026-12-11T09:01:46+00:00",
+      "query": "HLB제넥스"
+    },
+    {
+      "title": "HLB생명과학 등, HLB제약 지분 18.97% 유지·특별관계자 담보대출 연장 - 데이터투자",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53d1pyaGNXU3lHaW9hQW5uUlh3TGxFbnpmbGJ4UHRzRFlTR0ZCYmlicVh1SndMc1NISjIyMlA0VDZjeVdET2kzMTNuV1dNckNDaUZibkJKd2N3RmZSdlZjYUhyekRNZ1k5dWtuSzlFRUUxUWc?oc=5",
+      "source": "데이터투자",
+      "pubDate": "2026-12-10T07:31:58+00:00",
+      "query": "HLB생명과학"
+    },
+    {
+      "title": "HLB제약, 대한민국 디지털 광고 대상 우수상 수상 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OVVVuOUpEUHhudHZYdGpVQ0poUmhCV1FVRVdoRGJLYzN4UkdlM24tOGYtOE9wZWFzSHR4OFNnMU44ZkktQmFyRWlYbHV0N3pXaURKSDFCRFJLTnZYbXFpMA?oc=5",
+      "source": "뉴스1",
+      "pubDate": "2026-12-10T00:07:47+00:00",
+      "query": "HLB제약"
+    }
+  ],
+  "fetchedAt": "2026-12-15T23:53:19.027883+00:00",
+  "count": 15
 }
