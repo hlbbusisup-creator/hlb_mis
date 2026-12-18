@@ -8,13 +8,6 @@
       "query": "HLB FDA"
     },
     {
-      "title": "HLB이노베이션, 전환가액 13,695원에서 13,043원으로 조정…무상증자 반영 - 파이낸스투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDcTJvOG5XUlM0dzdLekFEZG1mRlE3VmkwOGpPVEVmeUpFRkE1ai1EeDI1SnRPNzI1LTF5VVNPOV9KblNsSUVPaXBiS0w3Q1JBc2hZQkZnbTNCT0F3QUkyU01HNEl1aTUxY1U3Ug?oc=5",
-      "source": "파이낸스투데이",
-      "pubDate": "2026-12-18T06:59:54+00:00",
-      "query": "HLB이노베이션"
-    },
-    {
       "title": "HLB, 담관암 신약 美 처방 시장 진입…허가 넘어 사업화 단계로 - 메디컬투데이",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WeDVjYzFDaWttLTZwVThmWjdXN0o2VXFHMXQ2UnduZlBmVGMyWHJkLUVDbWlTZjdGcjlTSTRtZkI0NjlZT2dDa2FCM0I3UlpKdGYwbTZKV2RwZXMtRXYxR1pJYy1hYWRub3hQZA?oc=5",
       "source": "메디컬투데이",
@@ -50,18 +43,25 @@
       "query": "HLB펩"
     },
     {
-      "title": "현대요트, 중고요트 거래 플랫폼 론칭…30개 항목 현장 점검 - IT타임스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13WkhfSjJ5TUc4WC1hTUxKa28yMllaMnBQeXVUXzdtM0EtZUhYb2hITFY0RFl2Mm1tWkNTMDlXazZEazJXX25KbENwNHBZWUR0MVpVbUlVbTZqZVVIb3loVEJfOGRvTUpw?oc=5",
-      "source": "IT타임스",
-      "pubDate": "2026-12-17T14:19:27+00:00",
-      "query": "현대요트"
-    },
-    {
       "title": "HLB테라퓨틱스, 170억 CB 풋옵션 도래 가시권…또 유증 카드 꺼내나 - 녹색경제신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1UDdmV0Q5NWVsT1JIUE5MNFdieVJhUV9fQTBDSEJhRnBTU0lMMkRUZGF5MWVfdzEzRjhEeGVJalBHT2lCa1YyUFowQlJIXzhDUmZYaDQ4Y2o0Sy14WFlXMnZnMTNtQlpa?oc=5",
       "source": "녹색경제신문",
       "pubDate": "2026-12-17T07:07:52+00:00",
       "query": "HLB테라퓨틱스"
+    },
+    {
+      "title": "현대요트, 중고요트 온라인 거래 플랫폼 개설 - 데일리바이트",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV0ZWYWpoSFNRbW9aNkhPemVsR0ozRGJsd1RyWnV1cVcxdGNMLWkyRkFJVEc2emhhMzQyalZpV2lyRW5XMnhOSDFMNVVYQ1hVOEYtU2VudW9EcVZxLUFodnVtWEtvaWJyYmt2LUx1OWcteFI1Q2lPSGktM1hDekF2eGRvUloxdw?oc=5",
+      "source": "데일리바이트",
+      "pubDate": "2026-12-17T06:46:18+00:00",
+      "query": "현대요트"
+    },
+    {
+      "title": "현대요트, 중고요트 거래에 현장 검증 도입…유통사업 확대 - 한국면세뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1USEREVWtwdTFCWkNHZ2lIZzZvblpCZEo1dm5GTkJLdzBCUl9sWTl5MmYwWmwzV1ByWDRpTGFSWlBVNHFlRDhKRC1nMXNNY3Itc0tIM3hpUXBUZVRfOUhPbEo5YkpOUHhBZ0E?oc=5",
+      "source": "한국면세뉴스",
+      "pubDate": "2026-12-17T05:53:00+00:00",
+      "query": "현대요트"
     },
     {
       "title": "HLB펩 120억 증자…계열사 사채 갚고 나면 남는 현금 58억 - 한국신용신문",
@@ -118,15 +118,8 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-14T04:33:38+00:00",
       "query": "HLB 임상"
-    },
-    {
-      "title": "HLB생명과학, 조직은행 허가 취득…인체조직 이식재 사업 확대 - 약업신문",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTBxSlMzMjUtb1FhRzh3QXRMOEJHUDJHOTJNTEhvNHhXUzM5eXFNUWlhOHo5QW42NldPUjZHS1dvR0NWdi1WWjBacHVNcFhVbGxzTmljM2VVdTMxVk84Ml80RGlySThPM1FaUUlXd1gwZk1UUk5ZZlFVUXE0Y0JYU0tJSElzM1AzWlcwTVRYM3ZycWhkaEtNclF5aXZlSVhhSVI5c3hRTkIwQ1NSSGE4TlZqV05yd1FVQUgtYjJyaWxQUW1HZ1pJeDR3?oc=5",
-      "source": "약업신문",
-      "pubDate": "2026-12-12T23:54:57+00:00",
-      "query": "HLB생명과학"
     }
   ],
-  "fetchedAt": "2026-12-18T15:43:06.230918+00:00",
-  "count": 18
+  "fetchedAt": "2026-12-18T20:13:26.531275+00:00",
+  "count": 17
 }
