@@ -1,10 +1,17 @@
 {
   "news": [
     {
-      "title": "HLB 자회사 엘레바, 담관암 신약 '리픽투' 美 공식 출시 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MUEFNUm54MlNJWTBxU3JrVnVRdk1rUmtlYTFxYzVWV1BPeGVoRGFkTU9HVVdTTnlPV0I4MjdIV3JYWkp2VjZscnFzZm5uQQ?oc=5",
-      "source": "전자신문",
-      "pubDate": "2026-12-18T01:05:26+00:00",
+      "title": "HLB이노베이션, 4회차 전환가액 17,651원으로 조정…무상증자 반영 - 파이낸스투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VdGUtQk9qUEUtMk1NMHpfQkRNa19TZVFKd2xraExMZFg4UkYxZExPNzJxYXFVNUM2UHpkN2tvclRkNDNUMmFpM2dtWnVjNjF3b0J1LUxxX0hkSGh0NWxyeFJWZjV4MDZfOGdsdA?oc=5",
+      "source": "파이낸스투데이",
+      "pubDate": "2026-12-18T07:02:43+00:00",
+      "query": "HLB이노베이션"
+    },
+    {
+      "title": "HLB 자회사 엘레바, 담관암 신약 ‘리픽투’ 미국 공식 출시 - 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JR3pnbkRzZ1AtdlhsaktvMjBOaVNuY3FXOXVqUWNLVlpTVkZRS2JZbnhIVzFPcE1DSzJ0U2hhVVM2VEQ1djMtTkp5TkVFTWVXS0QzQ3Z2bkMxV3UyM2E4RjBZMEE?oc=5",
+      "source": "서울경제TV",
+      "pubDate": "2026-12-18T05:39:59+00:00",
       "query": "HLB 신약"
     },
     {
@@ -29,6 +36,13 @@
       "query": "HLB FDA"
     },
     {
+      "title": "이원직 전 롯데바이오 대표, HLB펩 지휘봉 잡는다…펩타이드 API 글로벌화 시동 - MEDI:GATE NEWS",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IdGZ5OHVYNV9maFFna2ZhUGZsU3BHV3BJcU5aQ2lEZUYxSzN0ZDZveDhRQzBFWTZscEJSRzFWSC1VNDRhcVVqRnFadGJNMXpZV0VFMmdVZHdJWVhocjJJNDJzaTRMZndpM3pzb3Bn?oc=5",
+      "source": "MEDI:GATE NEWS",
+      "pubDate": "2026-12-17T17:54:51+00:00",
+      "query": "HLB펩"
+    },
+    {
       "title": "현대요트, 중고요트 거래 플랫폼 론칭…30개 항목 현장 점검 - IT타임스",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13WkhfSjJ5TUc4WC1hTUxKa28yMllaMnBQeXVUXzdtM0EtZUhYb2hITFY0RFl2Mm1tWkNTMDlXazZEazJXX25KbENwNHBZWUR0MVpVbUlVbTZqZVVIb3loVEJfOGRvTUpw?oc=5",
       "source": "IT타임스",
@@ -36,25 +50,11 @@
       "query": "현대요트"
     },
     {
-      "title": "[BioS]HLB파나진, 면역진단 자회사 \" - 이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MdFZLRFVrNzdVZXJOWm5yTHRVa1RNaEZSNUVmWWhMLWRmZWFJR0RvWmpTd0NnTlhiQXMtcVNOelgwV2hYODM4ZWdCLXdXT3Bxa0tzYTVCY29fZmhEN3o3b2RDZnZfX05q?oc=5",
-      "source": "이투데이",
-      "pubDate": "2026-12-17T12:03:58+00:00",
-      "query": "HLB파나진"
-    },
-    {
       "title": "HLB테라퓨틱스, 170억 CB 풋옵션 도래 가시권…또 유증 카드 꺼내나 - 녹색경제신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1UDdmV0Q5NWVsT1JIUE5MNFdieVJhUV9fQTBDSEJhRnBTU0lMMkRUZGF5MWVfdzEzRjhEeGVJalBHT2lCa1YyUFowQlJIXzhDUmZYaDQ4Y2o0Sy14WFlXMnZnMTNtQlpa?oc=5",
       "source": "녹색경제신문",
       "pubDate": "2026-12-17T07:07:52+00:00",
       "query": "HLB테라퓨틱스"
-    },
-    {
-      "title": "HLB라이프케어-종근당, 연속혈당측정기 '피코링' 판매 계약 체결 - MEDI:GATE NEWS",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TOTBBeHhlcTBxcldheENfUnE5YngtNmEwUWlxQ29UbWNKY2pUZEstNHRrUzZ6Tnc0ZUg3RWloYjloS0d0Tll0Z2VwOW9hYzY1MXFsZW5vYU42RVVDRlRteUpnV0RTZFd1NThscQ?oc=5",
-      "source": "MEDI:GATE NEWS",
-      "pubDate": "2026-12-17T05:11:34+00:00",
-      "query": "HLB라이프케어"
     },
     {
       "title": "HLB 2만6,350원으로 밀려…리보세라닙 원료 제조소 FDA 실사 종결 - 잡포스트",
@@ -92,25 +92,11 @@
       "query": "HLB이노베이션"
     },
     {
-      "title": "HLB이노베이션 \"CAR-T, 중추신경계 림프종으로 적응증 확대\" - 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91V2NvYkNEY3I5WUZnVGN3X0NCUmlob0ZBYzZVdU05LWQ0cGQ5Q1F0WTQtZ3ZPb1BDd09XeXVpYXlHWV9jNTZxd3ZYS2xDUVBRWmpicG1pMlZfemRnUzBaZQ?oc=5",
-      "source": "아시아경제",
-      "pubDate": "2026-12-16T01:22:18+00:00",
-      "query": "HLB이노베이션"
-    },
-    {
       "title": "HLB·HLB생명과학 합병 재도전…결국 간암 신약 ‘리보세라닙’ 美 허가가 관건 - 메디컬투데이",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3aElSTzN4NDNILXJnVndHWGVsSzZWUTNfZUJZZjhGMzFUMnF6RjhNYWNHUWJXc3VMUlMzSkRiemVhWXR2c1FBOGczbE5venFiRFFTRnpZZW9KTXBRV0hzRS1vY0d0S2lGY3N1Ng?oc=5",
       "source": "메디컬투데이",
       "pubDate": "2026-12-16T00:13:47+00:00",
       "query": "HLB생명과학"
-    },
-    {
-      "title": "\"환자는 아시아에 있는데\"…HLB '리픽투' 성패 가를 셈법 - 메디칼타임즈",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUUNCcTdYdUFRdVdiZ2loSHQ0QVdNeXNyM2o0ZjdrRFRiVDRYNnEwWXpSUUp0T1hwc1FRNUE2Y0hfTks1dDE4Vi0yeDNFRkNIYnliUVIxYmxFeVY0ajYxY1FRc3VRRG9jdThJ?oc=5",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-15T17:37:25+00:00",
-      "query": "HLB 허가"
     },
     {
       "title": "대전대·대전권대학 산학협의체, HLB파나진과 업무협약 - 금강일보",
@@ -120,13 +106,6 @@
       "query": "HLB파나진"
     },
     {
-      "title": "HLB이노베이션 베리스모, KIR-CAR 전임상 성과 공개 - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Da05XQ1FETnNLUnp3cXpDb2VEeWVUTFVrYUNldUJSQVpNNjZGRGNVMWZzOVJlOGdQQWhTODdnNUxDSlNYQm1hVXlxbE54RXptazlFa1N4QUdSTnlwRUI0bQ?oc=5",
-      "source": "뉴스1",
-      "pubDate": "2026-12-15T06:15:24+00:00",
-      "query": "HLB이노베이션"
-    },
-    {
       "title": "대전대, 바이오 인재 양성 넘어 지역 정착까지… HLB파나진과 산학협력 강화 - 엔지오충청",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43NW5sYVZrWDRVVzZGdU9PcFZReVZJUU9kZ1JDVU9IS0s1OG1XSURrcm0xaE1ranNEVVVLUmdLemRHaVNmQTZLY0FteUdDd2tjNmJTRzNiWGl2eXc0cWR4Q0ZLcWJoUQ?oc=5",
       "source": "엔지오충청",
@@ -134,13 +113,27 @@
       "query": "HLB파나진"
     },
     {
-      "title": "HLB제넥스, 전환사채 30억원 만기 전 취득…취득금액 3,068,559,000원 - 파이낸스투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tTE5FV2c3QkRMbjFkUHhacFpkbzFYcEFqWHpWLU1zNFluTFhlOElTdGQwOU9CT3dOTFNYMl9uWnJDazdxMzNSV00xSlJPS3VmNlVDRDJPUDZzZmdncGNpV25wNmw2YUE5Z1JuRQ?oc=5",
-      "source": "파이낸스투데이",
-      "pubDate": "2026-12-14T07:00:54+00:00",
-      "query": "HLB제넥스"
+      "title": "FDA 제조실사 마친 HLB 간암신약 - 중소기업신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55elduNXR5ektyN3U2b3VRMU45VVF0MFdYOVRKRDQyeGlsT29jQ0s4QmRQX2piWEp4QVFIdnEyb3ZybU9HdmRXblBPb3l3ak5uZ21hRHA5MnpUbEJNNklNbWFTVXBJQV9RelAxY2J3?oc=5",
+      "source": "중소기업신문",
+      "pubDate": "2026-12-15T01:31:48+00:00",
+      "query": "HLB FDA"
+    },
+    {
+      "title": "HLB 베리스모, 혈액암 CAR-T 임상 1상서 반응률 85.7% - 히트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxMHpoR0JMaHZNWC1BUVNNS1FPTU9nZ2pzNzFwX3pmMmVhdWlocEtlYlFLY21fTGJjQnBVVFRsYkt1aTR5eGMzLVZzSmtXZWhBX0U5ZUZzRXphRGFFTEswd2FmU2tHUFhjTVRz?oc=5",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-14T04:33:38+00:00",
+      "query": "HLB 임상"
+    },
+    {
+      "title": "HLB생명과학, 조직은행 허가 취득…인체조직 이식재 사업 확대 - 약업신문",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTBxSlMzMjUtb1FhRzh3QXRMOEJHUDJHOTJNTEhvNHhXUzM5eXFNUWlhOHo5QW42NldPUjZHS1dvR0NWdi1WWjBacHVNcFhVbGxzTmljM2VVdTMxVk84Ml80RGlySThPM1FaUUlXd1gwZk1UUk5ZZlFVUXE0Y0JYU0tJSElzM1AzWlcwTVRYM3ZycWhkaEtNclF5aXZlSVhhSVI5c3hRTkIwQ1NSSGE4TlZqV05yd1FVQUgtYjJyaWxQUW1HZ1pJeDR3?oc=5",
+      "source": "약업신문",
+      "pubDate": "2026-12-12T23:54:57+00:00",
+      "query": "HLB생명과학"
     }
   ],
-  "fetchedAt": "2026-12-18T02:35:53.997659+00:00",
-  "count": 20
+  "fetchedAt": "2026-12-18T08:52:52.418655+00:00",
+  "count": 19
 }
