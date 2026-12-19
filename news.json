@@ -1,10 +1,10 @@
 {
   "news": [
     {
-      "title": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상 - 한국사회복지저널",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KUHhLZGxRc0ZPSXlZaGRrdUZxbVBBdFhXYlA1amVBOTM5cGc0eWl1VlB5RTI4ZG1JaUMwNHJpYUVTeGtLYzlUNzI5VTBMNmN4YU82b3VQNkRTeG5UY1dkSFhEbVkydVdyc2tCRA?oc=5",
-      "source": "한국사회복지저널",
-      "pubDate": "2026-12-19T01:58:01+00:00",
+      "title": "[부음]김기원(HLB오션테크 대표이사)씨 부친상 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCdWw3clp5ZEFMOElXTzBCUTZjMmg3djUwYzJEU3BiSXhuRHhSMUZsWU5OZ1RQZm9yeW9seGo5ZUhlSXdlVTR6X3VNOHVDQQ?oc=5",
+      "source": "전자신문",
+      "pubDate": "2026-12-19T06:27:26+00:00",
       "query": "HLB오션테크"
     },
     {
@@ -27,6 +27,13 @@
       "source": "메디컬투데이",
       "pubDate": "2026-12-17T23:06:53+00:00",
       "query": "HLB 허가"
+    },
+    {
+      "title": "[오늘의 증시일정] HLB이노베이션·한익스프레스·서울전자통신 등 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtMHhQXzR1Q2wxVjJ1bk0tUEVvWDRhWW9NaGVlXzZGXzlkNWMwR3JwSzhCdzEtcnRadktLUEV6R2NQVzBMZTQtRUNzVnViQlBtV3poeA?oc=5",
+      "source": "이투데이",
+      "pubDate": "2026-12-17T22:21:00+00:00",
+      "query": "HLB이노베이션"
     },
     {
       "title": "[오늘의 IR] 샘표·이노뎁·HLB바이오스텝 등 - 이투데이",
@@ -78,10 +85,10 @@
       "query": "HLB 임상"
     },
     {
-      "title": "HLB펩, 120억 제3자배정 유상증자 - 파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lcUpiS0gxUE1KUzBWVW1RVGNQTlBteGExV0pTWUd3cnZaVFdGS01NZEFlVGF2Q1NENlNpdGZONm5pWjFlY0dhR05saW05MUpWbjNDVkJrcUEyQQ?oc=5",
-      "source": "파이낸셜뉴스",
-      "pubDate": "2026-12-16T08:27:28+00:00",
+      "title": "HLB펩, 120억원 규모 유상증자 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTDQxM3RoTmZGYXlvUnM0X3A3RkVDWmwxdE5YNzlQX2xlbjJ0clNmZ0lmTFFhLURVcHdNWVgyMnZkR2l5dW51NXN6R0l3NEUtSmwxNGt6ODgxb3gtN3lTM2hqTzZUN0ltR3gwZFp3US1fR1hpRktQOU83WFpKVnNuZQ?oc=5",
+      "source": "이데일리",
+      "pubDate": "2026-12-16T08:22:47+00:00",
       "query": "HLB펩"
     },
     {
@@ -99,13 +106,6 @@
       "query": "HLB파나진"
     },
     {
-      "title": "HLB이노베이션 자회사 베리스모, '이중표적 KIR-CAR' 첫 전임상 결과 공개 - 팜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OU3RGLUNmSVQyTTM2THh2aUk1Q1N4aFdSNnMyTktJMXVLdGR0Nmtfc3kySy1UQ0xyb2RsblkzNXNJanFsa3dwNy1UVkI3Y3NTdDBiSUlnVHR6bWJqbkt2ZmM0bW5YaHczS0V3Tg?oc=5",
-      "source": "팜뉴스",
-      "pubDate": "2026-12-15T05:47:07+00:00",
-      "query": "HLB이노베이션"
-    },
-    {
       "title": "HLB 베리스모, 혈액암 CAR-T 임상 1상서 반응률 85.7% - 히트뉴스",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxMHpoR0JMaHZNWC1BUVNNS1FPTU9nZ2pzNzFwX3pmMmVhdWlocEtlYlFLY21fTGJjQnBVVFRsYkt1aTR5eGMzLVZzSmtXZWhBX0U5ZUZzRXphRGFFTEswd2FmU2tHUFhjTVRz?oc=5",
       "source": "히트뉴스",
@@ -113,6 +113,6 @@
       "query": "HLB 임상"
     }
   ],
-  "fetchedAt": "2026-12-19T04:59:13.752751+00:00",
+  "fetchedAt": "2026-12-19T10:42:04.152299+00:00",
   "count": 16
 }
