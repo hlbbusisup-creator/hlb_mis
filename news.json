@@ -1,10 +1,10 @@
 {
   "news": [
     {
-      "title": "[부음]김기원(HLB오션테크 대표이사)씨 부친상 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCdWw3clp5ZEFMOElXTzBCUTZjMmg3djUwYzJEU3BiSXhuRHhSMUZsWU5OZ1RQZm9yeW9seGo5ZUhlSXdlVTR6X3VNOHVDQQ?oc=5",
-      "source": "전자신문",
-      "pubDate": "2026-12-19T06:27:26+00:00",
+      "title": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상 - 한스경제",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ybU5KdmhEcm5QRndtcGkwbkRXcVU2bnBvUUJPU0Z5S1Q5anFld2hlTUdCTWRCMWRURmtXMDRZWFF6cnFLRHVlc1dWSi1EZHpLMkE5VGVac1BJeDZJeWVIamtyal9UcEt6N0dSRThrMNIBb0FVX3lxTE9ybU5KdmhEcm5QRndtcGkwbkRXcVU2bnBvUUJPU0Z5S1Q5anFld2hlTUdCTWRCMWRURmtXMDRZWFF6cnFLRHVlc1dWSi1EZHpLMkE5VGVac1BJeDZJeWVIamtyal9UcEt6N0dSRThrMA?oc=5",
+      "source": "한스경제",
+      "pubDate": "2026-12-19T15:09:19+00:00",
       "query": "HLB오션테크"
     },
     {
@@ -64,13 +64,6 @@
       "query": "현대요트"
     },
     {
-      "title": "HLB 2만6,350원으로 밀려…리보세라닙 원료 제조소 FDA 실사 종결 - 잡포스트",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tRFpnQjRLR2tzaFdKTjg5eFVQWi13cFRyVmhGS0QwNHFBU2tDbVNubG5XRll4WmlUS09zQ0hlREN0b2p6S3VGSVFWUGY3eW5iVUFwellrWEt0Y1dHcnhORkZHOEctZktPQ0xySE9R0gFyQVVfeXFMTkpUN1kzVU1OcldTd3cta1h3ZEdpYllFQ2ZVUTFqWEhvT3FjbExqM3V5YmdsMEg5Szdma3l0N1Q3NDRMbnpqQU5ZVDVqOEFkcmRPVG5XSFBYdEJzMnY3dmRoRG1ha2xBUXFzY2NhaTlzcUh3?oc=5",
-      "source": "잡포스트",
-      "pubDate": "2026-12-17T04:58:31+00:00",
-      "query": "HLB FDA"
-    },
-    {
       "title": "HLB펩 120억 증자…계열사 사채 갚고 나면 남는 현금 58억 - 한국신용신문",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EcmpfbExqaXJBcGlSTDNsT0FzSjd6Y2wtRlA2MHRqM1dRX0hLNjh3YkJmbUhYNllVWUVSMlQxdTJRWElXWFh5eHkxRU1zaWlubXd1eTFXSEV2MHhUTEdkcC12NG5rV05yNjBN?oc=5",
       "source": "한국신용신문",
@@ -120,6 +113,6 @@
       "query": "HLB 임상"
     }
   ],
-  "fetchedAt": "2026-12-19T15:37:12.689076+00:00",
-  "count": 17
+  "fetchedAt": "2026-12-19T19:20:58.209286+00:00",
+  "count": 16
 }
