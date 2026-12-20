@@ -1,18 +1,25 @@
 {
   "news": [
     {
+      "title": "[부고] 김기원(HLB오션테크 대표이사) 씨 부친상 - 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wVnZlLUE1aENtR2c2QlFaQ3UzeWh3QXdFOXBUYTFkaTlZdTREMjVUNTVKWUQ4cjFGdm5SOF9vUm45SFhPWjJ0YVREVlJfd1IxekdHNWtKNGNHMEhZa0tFcmNOUjg?oc=5",
+      "source": "서울경제TV",
+      "pubDate": "2026-12-20T06:41:19+00:00",
+      "query": "HLB오션테크"
+    },
+    {
+      "title": "\"환자는 아시아에 있는데\"…HLB '리픽투' 성패 가를 셈법 - 메디칼타임즈",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KWWJHNXRVM1lwanNiRUprRV9kdWpiUzZPMjhobDhUbU84UnZlSXRSeW1xQk1UVXVnSkcySUw3QktuSmlpZHg1dVZTYWxpNlIzdnc0N0Y5eEdXRlBHczlQY3ZGd1p1WktXYTFVUmpjZVpKWjA?oc=5",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-20T02:32:54+00:00",
+      "query": "HLB 신약"
+    },
+    {
       "title": "HLB 3%대 상승…HLB 그룹주 대체로 강세, HLB이노베이션은 3%대 내려 - CBC뉴스",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OVVRUSTlUUmNLVWZuMGpUZ25wU1Y0ejA1Z1ZPWFA0X0F0YlI4aGlqRXBIM3JmbnFoT2VxT3VxNG4tRmRNbmhvNlBfXzFpYUJkS3gxaVVLZzl5Y2YtMDJiSmRUOHhxbEpD?oc=5",
       "source": "CBC뉴스",
       "pubDate": "2026-12-20T00:20:00+00:00",
       "query": "HLB이노베이션"
-    },
-    {
-      "title": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상 - 한스경제",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ybU5KdmhEcm5QRndtcGkwbkRXcVU2bnBvUUJPU0Z5S1Q5anFld2hlTUdCTWRCMWRURmtXMDRZWFF6cnFLRHVlc1dWSi1EZHpLMkE5VGVac1BJeDZJeWVIamtyal9UcEt6N0dSRThrMNIBb0FVX3lxTE9ybU5KdmhEcm5QRndtcGkwbkRXcVU2bnBvUUJPU0Z5S1Q5anFld2hlTUdCTWRCMWRURmtXMDRZWFF6cnFLRHVlc1dWSi1EZHpLMkE5VGVac1BJeDZJeWVIamtyal9UcEt6N0dSRThrMA?oc=5",
-      "source": "한스경제",
-      "pubDate": "2026-12-19T15:09:19+00:00",
-      "query": "HLB오션테크"
     },
     {
       "title": "HLB·HLB생명과학, 합병 관련 온라인 주주간담회 개최 \"신약 사업권, 연구개발 역량 통합\" - MEDI:GATE NEWS",
@@ -41,13 +48,6 @@
       "source": "이투데이",
       "pubDate": "2026-12-17T22:00:00+00:00",
       "query": "HLB바이오스텝"
-    },
-    {
-      "title": "HLB 간암 신약 FDA 본심사 재개…내년 4월 결론 - 메디칼타임즈",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByOU5GSW9GY1hsN3BrSEVUVm9XRk9Pa1hXQWpwY2ZTYktGXzJaSW5SY2NudlFzN0hIc2Mzc0xTVUhBRnZZRGszajlCMEpvekNmejJhX1c4ZDhqcnhBbG1OUXJpQjhCV1FiTXFySGtWRHZPZw?oc=5",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-17T21:46:29+00:00",
-      "query": "HLB FDA"
     },
     {
       "title": "HLB테라퓨틱스, 170억 CB 풋옵션 도래 가시권…또 유증 카드 꺼내나 - 녹색경제신문",
@@ -92,13 +92,6 @@
       "query": "HLB펩"
     },
     {
-      "title": "\"환자는 아시아에 있는데\"…HLB '리픽투' 성패 가를 셈법 - 메디칼타임즈",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUUNCcTdYdUFRdVdiZ2loSHQ0QVdNeXNyM2o0ZjdrRFRiVDRYNnEwWXpSUUp0T1hwc1FRNUE2Y0hfTks1dDE4Vi0yeDNFRkNIYnliUVIxYmxFeVY0ajYxY1FRc3VRRG9jdThJ?oc=5",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-15T17:37:25+00:00",
-      "query": "HLB 허가"
-    },
-    {
       "title": "대전대·대전권대학 산학협의체, HLB파나진과 업무협약 - 금강일보",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXYS1zczBzNFVJSEp6dTJpd2ZoNGhQUk94N3Q1bkVqZExmWlJZXzdKUnRCdnFXQ0NuV0h3Z2ZJRXhpamhiTWRGNGtrTFVocFB2YktMbksyTjdsdG9kWkp0eEtCSkRUXzB4U2c?oc=5",
       "source": "금강일보",
@@ -120,6 +113,6 @@
       "query": "HLB 임상"
     }
   ],
-  "fetchedAt": "2026-12-20T01:21:44.721734+00:00",
-  "count": 17
+  "fetchedAt": "2026-12-20T06:52:51.681962+00:00",
+  "count": 16
 }
