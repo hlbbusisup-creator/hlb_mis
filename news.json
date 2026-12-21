@@ -1,10 +1,24 @@
 {
   "news": [
     {
-      "title": "HLB제넥스, “반도체 효소 기술, 단백질 식품 만든다” - 메트로신문",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1Y0pIS05FWExvRWhsa0RFV0NoM1phTHF6cHEzZ2VNd2FJSVo1Y090dW1xSzhzY2toMk9oZmJQMnU2Q0ZHclVJTGl0REhRQzhQSWJTbFZvcnJEck56QTNVQQ?oc=5",
-      "source": "메트로신문",
-      "pubDate": "2026-12-21T05:23:35+00:00",
+      "title": "[제9회 대한민국 강소기업 대상] HLB제약 주사 투여 부담 확 줄인 ‘장기지속형 제제’ - 중소기업신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXbjR0anptV1JBc2NBc0VQWXJCWUdfNFRRTEdrZXBYYU9QazQxVzFBTlBFSVkwSHVzMXNCTDlyM2tpQmhydmtUdHVfTWhlZEt3WmZkYWJUSVdQTXg4MEZhdlVNNkJmMXhGemRrcw?oc=5",
+      "source": "중소기업신문",
+      "pubDate": "2026-12-21T10:17:51+00:00",
+      "query": "HLB제약"
+    },
+    {
+      "title": "HLB바이오 \"동물 쓰지않는 차세대 비임상시험 내년 시작\" - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSTmhJZWdFZ3J6OC0xbE8xSzFPbzFSS3J3bHB6SXJseVpoak9sME5DdkJ3RU0tbGFpQjB1OFJxZnB2RXhfQ25mcFZqYXliTUMtMUFlZFhpRExYZw?oc=5",
+      "source": "한국경제",
+      "pubDate": "2026-12-21T08:30:28+00:00",
+      "query": "HLB 신약"
+    },
+    {
+      "title": "HLB제넥스, 서비푸드와 단백질 식품 소재 사업 확대 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52SWZmSFdwaWF4TDlEZERleERITnVXQ1pHekZ2Tmp2VTdqY3pCZWFHaGVJaXAxcUo1N09Tc2xmaWhHSFd1blFfZ1lXc0NuelFPVHo1dnREejJ6Sjl1Vzh1cA?oc=5",
+      "source": "뉴스1",
+      "pubDate": "2026-12-21T08:07:13+00:00",
       "query": "HLB제넥스"
     },
     {
@@ -20,13 +34,6 @@
       "source": "에너지경제신문",
       "pubDate": "2026-12-21T03:53:19+00:00",
       "query": "HLB 신약"
-    },
-    {
-      "title": "HLB제넥스, 서비푸드와 손잡고 고부가가치 식품 소재 시장 공략 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiSDBRVWpXMGxMZlRJemVTMzc4MlBpMWs0QUZ4WDJob3lMSmU1NHVwTGMxN1hLbVFGTXQ0NUVRc3BGWkRMR1RFdWplalpJcEdpSkxMMTVaQjV3Z3FtU01nUG5UbkdrVE8w0gFuQVVfeXFMUDhuakNFTEN3RWtubmwzMlBwU3RHMksxd3NwUFYtZkJmdGRUQWxRQTRaNFFhZDBsWlAxR0tMS25VZnJQS3NRVEkyY3lSc3NoNXdyTGdyYnhydnJWVC1tcFoyOUhWSUZsWUt6QldyTGc?oc=5",
-      "source": "머니투데이",
-      "pubDate": "2026-12-21T02:15:05+00:00",
-      "query": "HLB제넥스"
     },
     {
       "title": "HLB, ‘제2의 SK바이오팜’ 향해 - PRESS9",
@@ -132,15 +139,8 @@
       "source": "한국면세뉴스",
       "pubDate": "2026-12-17T05:53:00+00:00",
       "query": "현대요트"
-    },
-    {
-      "title": "HLB이노베이션, 기존 CAR-T 치료 후 재발 환자 2명서 완전반응…후속 임상 주목 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PcHhjdUR3TklaUjZrSGRrdzZQZ2lEbnpqUnNoLW84dm9LVW0wOElUOHgxWU9sZ2VkTGZrS0UyOU5jZFNVQVV3QkJGdGp5WVVnVy1YZ3FRbVU2Ujlq?oc=5",
-      "source": "뉴스핌",
-      "pubDate": "2026-12-17T01:06:00+00:00",
-      "query": "HLB 임상"
     }
   ],
-  "fetchedAt": "2026-12-21T06:29:40.389383+00:00",
+  "fetchedAt": "2026-12-21T16:19:03.104048+00:00",
   "count": 20
 }
