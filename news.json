@@ -1,10 +1,10 @@
 {
   "news": [
     {
-      "title": "[제약브리핑] HLB제약·HLB글로벌, 대한민국 강소기업대상 수상 외 - 서울파이낸스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pd3BHVDdpWkE4VnVCdlcwdVJFVUlLNlR4dnJkZHBJOG14aTNjdl90dThXV3I1eGxDZ2NXdG9EcWZ6TzFWZHM2R2RFckVHNnMzRWY1WU11ZmlKTnZObHJqYVB3Y2NRN3FPb0E?oc=5",
-      "source": "서울파이낸스",
-      "pubDate": "2026-12-22T01:13:52+00:00",
+      "title": "HLB제약·HLB글로벌, 대한민국 강소기업대상서 나란히 수상 - PRESS9",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VNFJQUEtxVlBxQjlWU1Z0eTU2ZHByOEh0YWxKX1hfUndwbThuU3Q3dXI2b0tMYnVEenN3TG1xR3UyQWVzYk1ycXdRcTIyRTdVR251LVJjdWUwYUh0UUNkNkotbmFQQQ?oc=5",
+      "source": "PRESS9",
+      "pubDate": "2026-12-22T06:19:07+00:00",
       "query": "HLB제약"
     },
     {
@@ -43,18 +43,18 @@
       "query": "HLB 계약"
     },
     {
+      "title": "HLB제넥스, 산업용 효소 넘어 단백질 식품 소재 공략 - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rdkczLVBHMzM5WWlUSFVuMHlCVmhEUmNrS2RHeW9VUjl1ckZHWWhVWWZCY0cwWXZJbGE4YTBhWnlPcTVzTnozY2JQbDNzTzk5?oc=5",
+      "source": "데일리팜",
+      "pubDate": "2026-12-21T17:41:56+00:00",
+      "query": "HLB제넥스"
+    },
+    {
       "title": "HLB바이오 \"동물실험 없는 차세대 비임상시험 내년 시작\" - 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSTmhJZWdFZ3J6OC0xbE8xSzFPbzFSS3J3bHB6SXJseVpoak9sME5DdkJ3RU0tbGFpQjB1OFJxZnB2RXhfQ25mcFZqYXliTUMtMUFlZFhpRExYZw?oc=5",
       "source": "한국경제",
       "pubDate": "2026-12-21T08:30:28+00:00",
       "query": "HLB 임상"
-    },
-    {
-      "title": "HLB제넥스, 서비푸드와 단백질 식품 소재 사업 확대 - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52SWZmSFdwaWF4TDlEZERleERITnVXQ1pHekZ2Tmp2VTdqY3pCZWFHaGVJaXAxcUo1N09Tc2xmaWhHSFd1blFfZ1lXc0NuelFPVHo1dnREejJ6Sjl1Vzh1cA?oc=5",
-      "source": "뉴스1",
-      "pubDate": "2026-12-21T08:07:13+00:00",
-      "query": "HLB제넥스"
     },
     {
       "title": "HLB 담관암 신약, 美 공식 출시…시장 안착 ‘시동’ - 에너지경제신문",
@@ -127,6 +127,6 @@
       "query": "HLB테라퓨틱스"
     }
   ],
-  "fetchedAt": "2026-12-22T04:03:08.719311+00:00",
+  "fetchedAt": "2026-12-22T11:26:56.213721+00:00",
   "count": 18
 }
