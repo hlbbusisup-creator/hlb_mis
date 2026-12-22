@@ -1,18 +1,46 @@
 {
   "news": [
     {
+      "title": "[제약브리핑] HLB제약·HLB글로벌, 대한민국 강소기업대상 수상 외 - 서울파이낸스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pd3BHVDdpWkE4VnVCdlcwdVJFVUlLNlR4dnJkZHBJOG14aTNjdl90dThXV3I1eGxDZ2NXdG9EcWZ6TzFWZHM2R2RFckVHNnMzRWY1WU11ZmlKTnZObHJqYVB3Y2NRN3FPb0E?oc=5",
+      "source": "서울파이낸스",
+      "pubDate": "2026-12-22T01:13:52+00:00",
+      "query": "HLB제약"
+    },
+    {
+      "title": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\" - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56ZzNNUWx1ZVNsQzcwaFRIcldBZGF1VENIQ09JZTMxU2Exa0Y3WTgtbnlpbTNtX1JuZnRNMlFwUklCVEZzNVVuazZ2cGp5aW82OEtYMnJCWkx1dw?oc=5",
+      "source": "한국경제",
+      "pubDate": "2026-12-22T00:31:36+00:00",
+      "query": "HLB 임상"
+    },
+    {
+      "title": "HLB이노베이션, CAR-T 치료 후 재발 환자도 완전관해…혈액암 치료제 효과 기대 [Why 바이오] - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ETUljc0NaMG1LWEVfREhMUVdyMWN3LVByX0FWdGZSVHBlcnRqNmN6bjdpRi0yRzh3c3Y5N1dHUHdVUHhmWDB3NzZjYWpyMVdPeXfSAVNBVV95cUxQb3Jmb2pRTEdzV1dzYXdraV9YcGotUWQ5MHF3cDdqZjZHbWxKaFJ0RDZSSnJxcGZtQjFtRGQ2RnZHcVBaeTRkRVQ3MjdRNGVQTS0wNA?oc=5",
+      "source": "서울경제",
+      "pubDate": "2026-12-21T23:46:53+00:00",
+      "query": "HLB이노베이션"
+    },
+    {
+      "title": "[모닝 리포트] \"HLB이노베이션, 혈액암 임상 성과에 목표가↑\" - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hUW4wWG1QTVNiOE4tMko4NHdob2Q0Zi1ZMFhCcUs3LWVvcjFPTkZOQ3oxU25rc1hkeWZHRmRlMDdHWFR3eUhZY0pZeUs2UlB4UXdrVWtVQ0JFOVZV?oc=5",
+      "source": "뉴스핌",
+      "pubDate": "2026-12-21T23:30:00+00:00",
+      "query": "HLB 임상"
+    },
+    {
+      "title": "HLB이노베이션, 치료제 개발 순항…목표가↑-현대차 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KbHMwMm4xLU9aSkpRTE1yd3pITi03anJZYXJxZXdEUXBZZVdmTDI5THpzekd2NzNKeWFoLXYzQ0NWbXBrdG5LTFNOTVlWSG0tdlJkYmRTRlpxd0sxOC0yekxKZFExRWZq0gFuQVVfeXFMTmNacVB3bXgtYkFuREVpYzE2QUQ1cjY2SFhLWm4zNnh6WEVxejZGXy1XU3VnLXR3cDVvTUFoY3kxdDRBT0NITG9fRHVCcXo4VXhIZHE4STViVGN6X05rQWVTTzRVOExUdWpaVnJOSEE?oc=5",
+      "source": "머니투데이",
+      "pubDate": "2026-12-21T23:22:02+00:00",
+      "query": "HLB이노베이션"
+    },
+    {
       "title": "HLB 리픽투, 美 공보험 내년 4월 의무급여 가능…1분기 적용 여지도 - 메디코파마",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4d2lQbU10ZjQxeERYakZCaUgzSW15V3hjcUdOeEE3ck9HblIzazR4S096U3lFMnhvRWd3SVNFbTd0U0lDQ1hWUDM3Z1d0SVVBNC0yZnpkYlNfZG9UYVZoZ29lWFhEekdaV0Vhb2lRVkd3UQ?oc=5",
       "source": "메디코파마",
       "pubDate": "2026-12-21T22:10:00+00:00",
       "query": "HLB 계약"
-    },
-    {
-      "title": "[제9회 대한민국 강소기업 대상] HLB제약 주사 투여 부담 확 줄인 ‘장기지속형 제제’ - 중소기업신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXbjR0anptV1JBc2NBc0VQWXJCWUdfNFRRTEdrZXBYYU9QazQxVzFBTlBFSVkwSHVzMXNCTDlyM2tpQmhydmtUdHVfTWhlZEt3WmZkYWJUSVdQTXg4MEZhdlVNNkJmMXhGemRrcw?oc=5",
-      "source": "중소기업신문",
-      "pubDate": "2026-12-21T10:17:51+00:00",
-      "query": "HLB제약"
     },
     {
       "title": "HLB바이오 \"동물실험 없는 차세대 비임상시험 내년 시작\" - 한국경제",
@@ -34,13 +62,6 @@
       "source": "에너지경제신문",
       "pubDate": "2026-12-21T03:53:19+00:00",
       "query": "HLB 신약"
-    },
-    {
-      "title": "전일 기공식을 진행한 향남 신공장 준공 시 HLB그룹 제약사업 생산거점 확보 기대효과 그래픽 이미지.(이미지=HLB제약) - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMi3AhBVV95cUxPdk01WEZUSW83VEg1Y0JKeUpNcURjd2hvVE91UzBYMy0yOTV1Wm16QVlQZTNZV1dsV3FfNnZPeVZjZ0pmQndxdGlicTAtNVg5cDlkdDdrYW1qdGh3VEZjQmpEalR1X3ZyQThkblpSOVlDVGpucmFMQUFIQ2VPZ2xjT0F5WTF1ZEdTalpDb2drT19QS3gwTDBuVDNfVlIwa3hrMW9RSGJzZllfSkczbGE3SDdTalpFM3dMM01TMk8wMVllS1pfMUVDaG5vWnF5NEU3SG90THlmbkZqbEtmeUNIU1EwRTRPUjJXeFRNcDlZMDhoeThjZExlYlVxdFhlVi1zdzJtU0ZSZFNpYS10cDJNSk5WT28wUUo5dXNzWDgxT3p5MndibXhveWJIakFMcU9HRmNfWFYyekVoLW40YndUNFJvSzVhNGZGYXVPWnM5ZVdDWGw0Z0cyWFVmMzAtdXpOcThIclZaQy02eGcxU2VIV0lxMUJXWU9LMTRoU0hqRUNRTHpDMzRLNU80T0d1bGFEbjAwUndiQV9PLUo0ekl3b1Z1d1pDRUgwMEdKakR6WXU3RU9oUHY1Y3Y3RWJ6ZGhQbFFQbDVvOE1ER0dIT1dqNm95SElpbGJrZzNraVhvSlBBdWJOS0Y1Y3ZSdlJ6V1Z3SXJLdXh3bENHTTJ0YlhaaUllb19Ob25meWhPa01TOU1wZlRQNXVCTDRiTlM0SFloUGFscWR5eGRNWExERl9nX2JOUXZnXzBPZWRQcjZCRmNyMWkzT1VoQXY1a0VMazg3SzVfQ3FjNF84ZFFnUExIZFo5QkRtUXZ5MHJkbHhIZmp3RUY2SkpjWmxQOG5haHlYWnROWFllTUdyZjV6WnNySGJWcDd2eGNjOEJ3Uk1NeG5ITzRYUGdEMVpYUVo3NGN1eV9yaUlVVjlLN3F5NzRxdkxSdXVuQnlNYkswRFJoUnVPR2FnQW80VGpvRHZobTU1cjRTdGNOOXRCWERSaUIwVU9wNVVsOWsyd3BwSm94ZGRXNHFoOXNFZkxncUNBdi14ZER0TzYzT3hLanpMU3hERFk5YUhyMDlxa3BkbjZyVklmOWdVbmpXcHdEeGRIRnFUOEQyazM0cUg4ckRObUFnb1RwNUhTSlZkWWF5cjE3YmxmNG9xRHJjb2N5clJEVmFEV29ZaGtqS3JUdlplUWtmTHBIQkN3LVRiZHpaV2ZHaDRpV0szdkF5Y05hZTZuQTdDMy1XM3U3dEpveXNSOEtYUkFKWnkyaGN4VjJlbVNWY0EtZmc2MldfS2tiZGt2UV9PSkVieUNSb0QycDB5bVlJMzJYWlM1V1pOY1hwX09fR3lDeS1nRmd5MjlyclhmZDVYV3JkTkNnNlk1SzZtYmZPc29sb0kxV2Y4WEZrdF82VUJYdUUwZURLMVZ0WENiUzBzdWhPVV9URkVibnhCMlZkNVhJMVFnbTY4VkhjUy1xVld5M1dGb2lyc2ZBMHQ?oc=5",
-      "source": "전자신문",
-      "pubDate": "2026-12-20T17:58:36+00:00",
-      "query": "HLB제약"
     },
     {
       "title": "[부고] 김기원(HLB오션테크 대표이사) 씨 부친상 - 서울경제TV",
@@ -104,15 +125,8 @@
       "source": "녹색경제신문",
       "pubDate": "2026-12-17T07:07:52+00:00",
       "query": "HLB테라퓨틱스"
-    },
-    {
-      "title": "HLB이노베이션, 기존 CAR-T 치료 후 재발 환자 2명서 완전반응…후속 임상 주목 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PcHhjdUR3TklaUjZrSGRrdzZQZ2lEbnpqUnNoLW84dm9LVW0wOElUOHgxWU9sZ2VkTGZrS0UyOU5jZFNVQVV3QkJGdGp5WVVnVy1YZ3FRbVU2Ujlq?oc=5",
-      "source": "뉴스핌",
-      "pubDate": "2026-12-17T01:06:00+00:00",
-      "query": "HLB 임상"
     }
   ],
-  "fetchedAt": "2026-12-21T23:10:57.188958+00:00",
-  "count": 16
+  "fetchedAt": "2026-12-22T04:03:08.719311+00:00",
+  "count": 18
 }
