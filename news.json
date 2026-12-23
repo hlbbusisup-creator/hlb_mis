@@ -5,7 +5,14 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ?oc=5",
       "source": "PRESS9",
       "pubDate": "2026-12-23T04:00:00+00:00",
-      "query": "HLB 신약"
+      "query": "HLB 임상"
+    },
+    {
+      "title": "HLB그룹주 대체로 강세…HLB 5%대·HLB테라퓨틱스 8%대 상승 - CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3R3FnSFg5b3JLRm9RWWx2MHhfMXlhem4xVWhzbmVXT0lTRFFVbUROMGhYMTRmUEx5YjJjMU5xYlpEMUYyZW5LSFJQTkF1WUJGV25sRTJVVjV2eXFHUklCSTRjenpVRXBN?oc=5",
+      "source": "CBC뉴스",
+      "pubDate": "2026-12-23T02:38:47+00:00",
+      "query": "HLB테라퓨틱스"
     },
     {
       "title": "HLB 리보세라닙 병용, 中서 간암 수술 후 추가 투여 효과 검증 - 메디코파마",
@@ -15,10 +22,10 @@
       "query": "HLB 임상"
     },
     {
-      "title": "HLB제약·HLB글로벌, 대한민국 강소기업대상 나란히 수상 - 약사공론",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMMzZyYlBHejJseGdHTHBoWEUyd0g3M3UwVWpyMG1uTmlBamE2NVEtekpDdHZ2NlV6VkZyX3pjVjFndzVLZFF1VGNUZ3loMFF4TU91STRhWWY0bkFBWWdjZXFoblFsTFlLZXFLaA?oc=5",
-      "source": "약사공론",
-      "pubDate": "2026-12-22T02:13:00+00:00",
+      "title": "HLB제약·HLB글로벌, 대한민국 강소기업대상서 나란히 수상 - PRESS9",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VNFJQUEtxVlBxQjlWU1Z0eTU2ZHByOEh0YWxKX1hfUndwbThuU3Q3dXI2b0tMYnVEenN3TG1xR3UyQWVzYk1ycXdRcTIyRTdVR251LVJjdWUwYUh0UUNkNkotbmFQQQ?oc=5",
+      "source": "PRESS9",
+      "pubDate": "2026-12-22T06:19:07+00:00",
       "query": "HLB제약"
     },
     {
@@ -85,13 +92,6 @@
       "query": "HLB펩"
     },
     {
-      "title": "\"환자는 아시아에 있는데\"…HLB '리픽투' 성패 가를 셈법 - 메디칼타임즈",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KWWJHNXRVM1lwanNiRUprRV9kdWpiUzZPMjhobDhUbU84UnZlSXRSeW1xQk1UVXVnSkcySUw3QktuSmlpZHg1dVZTYWxpNlIzdnc0N0Y5eEdXRlBHczlQY3ZGd1p1WktXYTFVUmpjZVpKWjA?oc=5",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-20T02:32:54+00:00",
-      "query": "HLB 허가"
-    },
-    {
       "title": "HLB바이오스텝 자회사 크로엔, 'HLB바이오코드'로 사명 변경 - 약업신문",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2lTUE5mbl95NW9EUnFDZHV3RG9zN1c3SVBiSzNSOV8xS2NNVkt3TjdGeXBZT1p6NVJBY1JMT0NEUjFMWG5uSGp0anRLSUc3QTdwY0lhX3BPOVA1V0pWUnlKOUtpSDlVcnd3QVNYeUhQaEsyM1g5VUV0TS1aX1NNR3FFb01FYU5MSkhLc0JkV0pSaDhfTEM2dG53Nkl4YmVuOXc?oc=5",
       "source": "약업신문",
@@ -120,6 +120,6 @@
       "query": "현대요트"
     }
   ],
-  "fetchedAt": "2026-12-23T10:58:50.725056+00:00",
+  "fetchedAt": "2026-12-23T17:52:16.860993+00:00",
   "count": 17
 }
