@@ -1466,24 +1466,8 @@ if(S.dataVer!==DATA_VER){
   delete S.perf; delete S.wkCum;   // 화면 캐시만. 주간 입력(S.weekly)은 절대 지우지 않는다.
   S.dataVer=DATA_VER; ss(S);
 }
-var DEF_USERS=[
-  {id:'admin',      pw:'hlb2026!',       name:'관리자',       dept:'현장지원팀(본사)', rank:'부회장', role:'admin',   status:'active',last:'-'},
-  {id:'yang',       pw:'yang1234',        name:'양창훈',       dept:'현장지원팀(본사)', rank:'부장',   role:'viewer',  status:'active',last:'-'},
-  {id:'hlbvp',      pw:'hlb2026!',        name:'임원A',        dept:'HLB',            rank:'부사장', role:'viewer',  status:'active',last:'-'},
-  {id:'exec1',      pw:'exec1234',        name:'임원B',        dept:'HLB제약',         rank:'전무',   role:'viewer',  status:'active',last:'-'},
-  {id:'jindosa',    pw:'jindosa',         name:'진양곤 의장님', dept:'HLB',            rank:'의장',   role:'viewer',  status:'active',last:'-'},
-  {id:'thk',        pw:'thk',             name:'김태환 회장님', dept:'HLB',            rank:'회장',   role:'viewer',  status:'active',last:'-'},
-  {id:'icy',        pw:'icy',             name:'임창윤 부회장님',dept:'HLB',           rank:'부회장', role:'viewer',  status:'active',last:'-'},
-  {id:'jwkim',      pw:'jwkim',           name:'김종원 부회장님',dept:'HLB',           rank:'부회장', role:'viewer',  status:'active',last:'-'},
-  {id:'ssjmjh',     pw:'ssjmjh',          name:'문정환 부회장님',dept:'HLB',           rank:'부회장', role:'viewer',  status:'active',last:'-'},
-  {id:'ey.yang',    pw:'ey.yang',         name:'양은영 사장님', dept:'HLB',            rank:'사장',   role:'viewer',  status:'active',last:'-'},
-  {id:'swnam',      pw:'swnam',           name:'남상우 고문님', dept:'HLB',            rank:'고문',   role:'viewer',  status:'active',last:'-'},
-  {id:'dykim',      pw:'dykim',           name:'김대용',        dept:'HLB',            rank:'부사장', role:'viewer',  status:'active',last:'-'},
-  {id:'dkson',      pw:'dkson',           name:'손도국',        dept:'HLB',            rank:'부사장', role:'viewer',  status:'active',last:'-'},
-  {'id':'yun-woo.jeong',pw:'yun-woo.jeong',name:'정연우',      dept:'HLB',            rank:'상무',   role:'viewer',  status:'active',last:'-'}
-];
-// GAS Users 시트에서 사용자 관리. DEF_USERS는 GAS 로드 전 폴백용
-var _users = DEF_USERS.slice();
+// 계정·비밀번호는 서버(구글 시트 Users)에만 둔다. 이 파일에는 절대 적지 않는다(소스보기로 노출됨).
+var _users = [];   // 관리자 화면용 목록(비밀번호 없음)
 if(!S.logs)S.logs=[];
 
 // ============================================================
@@ -1491,6 +1475,32 @@ if(!S.logs)S.logs=[];
 // Apps Script 배포 후 아래 URL을 채워주세요
 // ============================================================
 var HLB_API_URL = 'https://script.google.com/macros/s/AKfycbxHwqnyCYW6tOgyTVXoHv7ns_EK997YZkHDhrmFqO2Y5fmA2Lrj-LxARW-ofJeElPDYYQ/exec';
+
+/* ── 서버 호출 공통 창구 ─────────────────────────────────────
+   로그인하면 받는 출입증(_tok)을 모든 요청에 붙인다. 출입증은 메모리에만 두므로
+   새로고침하거나 창을 닫으면 사라지고 다시 로그인해야 한다.
+   주소에 출입증이 남지 않도록 조회도 POST 로 보낸다. */
+var _tok = null, _outing = false;
+function hlbFetch(url, opt){
+  var p = {};
+  if (opt && opt.body) p = JSON.parse(opt.body);
+  else String(url).split('?').slice(1).join('?').split('&').forEach(function(kv){
+    var i = kv.indexOf('='); if (i > 0) p[kv.slice(0,i)] = decodeURIComponent(kv.slice(i+1));
+  });
+  p.t = _tok;
+  return fetch(HLB_API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(p)})
+    .then(function(r){ return r.text().then(function(t){
+      var j; try{ j = JSON.parse(t); }catch(e){ throw new Error('서버 응답 오류'); }
+      if (j && j.error === 'AUTH' && _tok) sessionEnd();
+      if (j && j.error === 'DENIED') showT('관리자만 할 수 있는 작업입니다.','err');
+      return { ok:r.ok, status:r.status, json:function(){ return Promise.resolve(j); } };
+    }); });
+}
+function sessionEnd(){
+  if (_outing) return; _outing = true; _tok = null;
+  showT('로그인 시간이 지났습니다. 다시 로그인해 주세요.','err');
+  setTimeout(function(){ location.reload(); }, 1800);
+}
 // ── 기준 보고 월 설정 (매월 데이터 업데이트 시 이 값을 변경) ──
 // 예: 5월 누계 데이터 → REPORT_MONTH = 5
 var REPORT_MONTH   = 5;       // 현재 보고 기준월 (1~12)
@@ -1554,7 +1564,7 @@ async function ensureAllTrend() {
   if (_allTrendCache) return _allTrendCache;
   if (!HLB_API_URL) return null;
   try {
-    var r = await fetch(HLB_API_URL + '?action=getAll');
+    var r = await hlbFetch(HLB_API_URL + '?action=getAll');
     var j = await r.json();
     if (j && !j.error && j.companyTrend) _allTrendCache = j;
   } catch(e) {}
@@ -1648,7 +1658,7 @@ async function loadSheetData(week) {
     if (badge) badge.textContent = '불러오는 중…';
 
     var url = HLB_API_URL + '?action=' + (week ? 'getWeek&week=' + encodeURIComponent(week) : 'getLatest');
-    var res  = await fetch(url);
+    var res  = await hlbFetch(url);
     var json = await res.json();
     if (json.error) { showApiStatus('error', json.error); return; }
 
@@ -1679,7 +1689,7 @@ async function applyPrevWeekWa(json) {
   try {
     var prevJson = _weekCache[prevIso];
     if (!prevJson) {
-      var res2 = await fetch(HLB_API_URL + '?action=getWeek&week=' + encodeURIComponent(prevIso));
+      var res2 = await hlbFetch(HLB_API_URL + '?action=getWeek&week=' + encodeURIComponent(prevIso));
       prevJson = await res2.json();
       if (!prevJson.error) _weekCache[prevIso] = prevJson;
     }
@@ -1709,7 +1719,7 @@ async function applyPrevWeekWa(json) {
 async function loadWeekList() {
   if (!HLB_API_URL) return;
   try {
-    var res  = await fetch(HLB_API_URL + '?action=getWeeks');
+    var res  = await hlbFetch(HLB_API_URL + '?action=getWeeks');
     var json = await res.json();
     if (json.weeks) updateWeekSelector(json.weeks, _currentWeek);
   } catch(e) {}
@@ -1719,7 +1729,7 @@ async function loadWeekList() {
 async function loadUsersFromAPI() {
   if (!HLB_API_URL) return;
   try {
-    var res  = await fetch(HLB_API_URL + '?action=getUsers');
+    var res  = await hlbFetch(HLB_API_URL + '?action=getUsers');
     var json = await res.json();
     if (json.users && json.users.length > 0) {
       _users = json.users;
@@ -1728,7 +1738,6 @@ async function loadUsersFromAPI() {
     var adm = document.getElementById('adminScreen');
     if (adm && adm.classList.contains('active')) rUsers();
   } catch(e) {
-    // 실패 시 DEF_USERS 폴백 유지
   }
 }
 
@@ -1841,35 +1850,35 @@ function getCurrentWeekStr() {
 }
 
 var PD=[
-  {k:'HLB',      c:'상장기업',n:'HLB',           p:19679,  g:42322,  a:7193,  wa:0,r:0.1700},
-  {k:'HLBLS',    c:'상장기업',n:'HLB생명과학',    p:32085,  g:71899,  a:18332, wa:0,r:0.2550},
-  {k:'HLBGL',    c:'상장기업',n:'HLB글로벌',      p:63295,  g:87884,  a:24965, wa:0,r:0.2841},
-  {k:'HLBPHM',   c:'상장기업',n:'HLB제약',        p:154533, g:161282, a:70936, wa:0,r:0.4398},
-  {k:'HLBTR',    c:'상장기업',n:'HLB테라퓨틱스',  p:59766,  g:60692,  a:16598, wa:0,r:0.2735},
-  {k:'HLBBS',    c:'상장기업',n:'HLB바이오스텝',  p:45743,  g:47900,  a:10200, wa:0,r:0.2129},
-  {k:'HLBINN',   c:'상장기업',n:'HLB이노베이션',  p:32217,  g:34801,  a:16877, wa:0,r:0.4850},
-  {k:'HLBPJ',    c:'상장기업',n:'HLB파나진',      p:15031,  g:17641,  a:5929,  wa:0,r:0.3361},
-  {k:'HLBGX',    c:'상장기업',n:'HLB제넥스',      p:24219,  g:27656,  a:11403, wa:0,r:0.4123},
-  {k:'HLBPEP',   c:'상장기업',n:'HLB펩',          p:4962,   g:9060,   a:2037,  wa:0,r:0.2248},
-  {k:'HLBENG',   c:'핵심기업',n:'HLB이엔지',      p:19533,  g:13794,  a:7186,  wa:0,r:0.5210},
-  {k:'HLBOT',    c:'핵심기업',n:'HLB오션테크',    p:27146,  g:31000,  a:9071,  wa:0,r:0.2926},
-  {k:'SHWA',     c:'핵심기업',n:'신화어드밴스',    p:51049,  g:79000,  a:35751, wa:0,r:0.4525},
-  {k:'FRESKO',   c:'핵심기업',n:'프레시코',        p:27441,  g:33125,  a:14246, wa:0,r:0.4301},
-  {k:'HLBBC',    c:'핵심기업',n:'HLB바이오코드',  p:8688,   g:10955,  a:3160,  wa:0,r:0.2885},
-  {k:'GFP',      c:'핵심기업',n:'지에프퍼멘텍',   p:19097,  g:23028,  a:7800,  wa:0,r:0.3387},
-  {k:'COABIO',   c:'벤처기업',n:'코아바이오',      p:2951,   g:4692,   a:1032,  wa:0,r:0.2199},
-  {k:'HLBNET',   c:'벤처기업',n:'HLB네트웍스',    p:5084,   g:5600,   a:2442,  wa:0,r:0.4361},
-  {k:'HDYACHT',  c:'벤처기업',n:'현대요트',        p:5290,   g:6685,   a:97,    wa:0,r:0.0145},
-  {k:'HLBLSRD',  c:'벤처기업',n:'HLB생명과학R&D', p:348,    g:367,    a:155,   wa:0,r:0.4223},
-  {k:'HLBSOL',   c:'벤처기업',n:'HLB솔루션',      p:5346,   g:7358,   a:1970,  wa:0,r:0.2677},
-  {k:'HLBENE',   c:'벤처기업',n:'HLB에너지',      p:3851,   g:12467,  a:3481,  wa:0,r:0.2792},
-  {k:'HLBCELL',  c:'벤처기업',n:'HLB셀',          p:11,     g:1845,   a:9,     wa:0,r:0.0049},
-  {k:'TINICO',   c:'벤처기업',n:'티니코',          p:5571,   g:8310,   a:1678,  wa:0,r:0.2019},
-  {k:'HLBLH',    c:'벤처기업',n:'HLB생활건강',    p:2596,   g:10000,  a:3269,  wa:0,r:0.3269},
-  {k:'HLBLC',    c:'벤처기업',n:'HLB라이프케어',  p:0,      g:5711,   a:410,   wa:0,r:0.0718},
-  {k:'HLBFNB',   c:'벤처기업',n:'HLB에프앤비',    p:5367,   g:7073,   a:1930,  wa:0,r:0.2729},
-  {k:'HELO',     c:'벤처기업',n:'헤일로유니버스',  p:0,      g:0,      a:180,   wa:0,r:null},
-  {k:'ORGARCH',  c:'벤처기업',n:'오리지널아카이브',p:13607,  g:0,      a:12187, wa:0,r:null}
+  {k:'HLB',      c:'상장기업',n:'HLB',           p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBLS',    c:'상장기업',n:'HLB생명과학',    p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBGL',    c:'상장기업',n:'HLB글로벌',      p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBPHM',   c:'상장기업',n:'HLB제약',        p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBTR',    c:'상장기업',n:'HLB테라퓨틱스',  p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBBS',    c:'상장기업',n:'HLB바이오스텝',  p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBINN',   c:'상장기업',n:'HLB이노베이션',  p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBPJ',    c:'상장기업',n:'HLB파나진',      p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBGX',    c:'상장기업',n:'HLB제넥스',      p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBPEP',   c:'상장기업',n:'HLB펩',          p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBENG',   c:'핵심기업',n:'HLB이엔지',      p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBOT',    c:'핵심기업',n:'HLB오션테크',    p:0,g:0,a:0,wa:0,r:null},
+  {k:'SHWA',     c:'핵심기업',n:'신화어드밴스',    p:0,g:0,a:0,wa:0,r:null},
+  {k:'FRESKO',   c:'핵심기업',n:'프레시코',        p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBBC',    c:'핵심기업',n:'HLB바이오코드',  p:0,g:0,a:0,wa:0,r:null},
+  {k:'GFP',      c:'핵심기업',n:'지에프퍼멘텍',   p:0,g:0,a:0,wa:0,r:null},
+  {k:'COABIO',   c:'벤처기업',n:'코아바이오',      p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBNET',   c:'벤처기업',n:'HLB네트웍스',    p:0,g:0,a:0,wa:0,r:null},
+  {k:'HDYACHT',  c:'벤처기업',n:'현대요트',        p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBLSRD',  c:'벤처기업',n:'HLB생명과학R&D', p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBSOL',   c:'벤처기업',n:'HLB솔루션',      p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBENE',   c:'벤처기업',n:'HLB에너지',      p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBCELL',  c:'벤처기업',n:'HLB셀',          p:0,g:0,a:0,wa:0,r:null},
+  {k:'TINICO',   c:'벤처기업',n:'티니코',          p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBLH',    c:'벤처기업',n:'HLB생활건강',    p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBLC',    c:'벤처기업',n:'HLB라이프케어',  p:0,g:0,a:0,wa:0,r:null},
+  {k:'HLBFNB',   c:'벤처기업',n:'HLB에프앤비',    p:0,g:0,a:0,wa:0,r:null},
+  {k:'HELO',     c:'벤처기업',n:'헤일로유니버스',  p:0,g:0,a:0,wa:0,r:null},
+  {k:'ORGARCH',  c:'벤처기업',n:'오리지널아카이브',p:0,g:0,a:0,wa:0,r:null}
 ];
 /* 주간 누계 원본 — GAS 응답으로만 갱신된다. 병합 결과(PD.a)를 여기 넣으면 안 된다. */
 var _wkCum = (S && S.wkCum) ? S.wkCum : {};
@@ -2149,17 +2158,47 @@ var BD={
 
 var cu=null,sbOpen=true,ovF='all',ovS='',_ch={},euId=null;
 
+var _loginBusy=false;
+function loginMsg(t){
+  var e=document.getElementById('lerr'); e.textContent=t; e.style.display='block';
+  clearTimeout(loginMsg._t); loginMsg._t=setTimeout(function(){e.style.display='none';},6000);
+}
 function doLogin(){
-  var id=document.getElementById('lid').value.trim();
-  var pw=document.getElementById('lpw').value;
-  var u=null,i;for(i=0;i<_users.length;i++){if(_users[i].id===id&&_users[i].pw===pw&&_users[i].status==='active'){u=_users[i];break;}}
-  var now=new Date().toLocaleString('ko-KR');
-  if(u){cu=u;u.last=now;if(HLB_API_URL)fetch(HLB_API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'saveUser',id:u.id,pw:u.pw,name:u.name,dept:u.dept,rank:u.rank,role:u.role,status:u.status,last:now})});S.logs.unshift({t:now,id:u.id,nm:u.name,dp:u.dept,ip:fIP(),rs:'성공'});if(S.logs.length>500)S.logs=S.logs.slice(0,500);ss(S);showPortal();}
-  else{S.logs.unshift({t:now,id:id,nm:'-',dp:'-',ip:fIP(),rs:'실패'});ss(S);var e=document.getElementById('lerr');e.style.display='block';setTimeout(function(){e.style.display='none';},3000);}
+  if(_loginBusy) return;
+  var id=document.getElementById('lid').value.trim(), pw=document.getElementById('lpw').value;
+  if(!id||!pw){ loginMsg('아이디와 비밀번호를 입력해 주세요.'); return; }
+  var b=document.querySelector('.lbtn'); _loginBusy=true; b.disabled=true; b.textContent='확인 중…';
+  document.getElementById('lerr').style.display='none';
+  var done=function(){ _loginBusy=false; b.disabled=false; b.textContent='로그인'; };
+  hlbFetch(HLB_API_URL,{body:JSON.stringify({action:'login',id:id,pw:pw})})
+    .then(function(r){return r.json();})
+    .then(function(j){
+      done();
+      var now=new Date().toLocaleString('ko-KR');
+      if(j&&j.ok&&j.token){
+        _tok=j.token; cu=j.user; cu.last=now;
+        document.getElementById('lpw').value='';
+        S.logs.unshift({t:now,id:cu.id,nm:cu.name,dp:cu.dept,ip:'-',rs:'성공'});
+        if(S.logs.length>500)S.logs=S.logs.slice(0,500); ss(S);
+        startData(); showPortal();
+        return;
+      }
+      S.logs.unshift({t:now,id:id,nm:'-',dp:'-',ip:'-',rs:'실패'}); ss(S);
+      if(j&&j.error==='LOCK') loginMsg('여러 번 틀려 10분간 잠겼습니다. 잠시 후 다시 시도해 주세요.');
+      else if(j&&j.error==='FAIL') loginMsg('아이디 또는 비밀번호가 올바르지 않습니다.');
+      else loginMsg('서버 점검 중입니다. 잠시 후 다시 시도해 주세요.');
+    })
+    .catch(function(){ done(); loginMsg('서버에 연결하지 못했습니다. 인터넷 연결을 확인해 주세요.'); });
+}
+/* 자료는 로그인한 뒤에만 불러온다 */
+function startData(){
+  if(cu.role==='admin'||cu.role==='manager') loadUsersFromAPI();
+  loadSheetData().then(function(){
+    var sel=document.getElementById('weekSelector'); if(sel) sel.style.display='';
+  });
 }
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&document.getElementById('loginScreen').classList.contains('active'))doLogin();});
-function fIP(){return '10.0.'+Math.floor(Math.random()*255)+'.'+Math.floor(Math.random()*254+1);}
-function doLogout(){cu=null;document.getElementById('portalRoot').classList.remove('active');document.getElementById('loginScreen').classList.add('active');document.getElementById('lpw').value='';}
+function doLogout(){_tok=null;cu=null;location.reload();}   // 새로고침해 화면에 남은 자료까지 비운다
 
 function showPortal(){
   var _ov=document.getElementById('sbOverlay');if(_ov)_ov.style.display='none';
@@ -2932,8 +2971,8 @@ function clrLogs(){if(confirm('모든 접속 이력을 삭제할까요?')){S.log
 function rDE(){var h='',i;for(i=0;i<PD.length;i++){var d=PD[i];h+='<tr><td><strong>'+d.n+'</strong></td><td><span class="chip '+(d.c==='상장기업'?'cli':d.c==='핵심기업'?'cco':'cve')+'">'+d.c+'</span></td><td><input type="number" id="dp_'+i+'" value="'+d.p+'" style="width:80px;border:1px solid var(--bd);border-radius:2px;padding:3px 6px;font-size:12px;text-align:right;font-family:inherit;outline:none"></td><td><input type="number" id="dg_'+i+'" value="'+d.g+'" style="width:80px;border:1px solid var(--bd);border-radius:2px;padding:3px 6px;font-size:12px;text-align:right;font-family:inherit;outline:none"></td><td><input type="number" id="da_'+i+'" value="'+d.a+'" style="width:80px;border:1px solid var(--bd);border-radius:2px;padding:3px 6px;font-size:12px;text-align:right;font-family:inherit;outline:none"></td><td><button class="btn btns btnsm" onclick="svDR('+i+')">저장</button></td></tr>';}document.getElementById('dataTB').innerHTML=h;}
 function svDR(i){var p=parseInt(document.getElementById('dp_'+i).value)||0;var g=parseInt(document.getElementById('dg_'+i).value)||0;var a=parseInt(document.getElementById('da_'+i).value)||0;PD[i].p=p;PD[i].g=g;PD[i].a=a;PD[i].r=g>0?a/g:null;S.perf=PD;ss(S);rDP();rPerf('all');showT('✔ '+PD[i].n+' 저장 완료','suc');}
 
-function openUM(){euId=null;document.getElementById('mTitle').textContent='사용자 추가';['mId','mPw','mNm'].forEach(function(id){document.getElementById(id).value='';});document.getElementById('mId').disabled=false;document.getElementById('uModal').classList.add('open');}
-function editU(id){var u=null,i;for(i=0;i<_users.length;i++){if(_users[i].id===id){u=_users[i];break;}}if(!u)return;euId=id;document.getElementById('mTitle').textContent='사용자 수정';document.getElementById('mId').value=u.id;document.getElementById('mId').disabled=true;document.getElementById('mPw').value=u.pw;document.getElementById('mNm').value=u.name;document.getElementById('mDp').value=u.dept;document.getElementById('mRk').value=u.rank;document.getElementById('mRo').value=u.role;document.getElementById('uModal').classList.add('open');}
+function openUM(){euId=null;document.getElementById('mTitle').textContent='사용자 추가';['mId','mPw','mNm'].forEach(function(id){document.getElementById(id).value='';});document.getElementById('mPw').placeholder='';document.getElementById('mId').disabled=false;document.getElementById('uModal').classList.add('open');}
+function editU(id){var u=null,i;for(i=0;i<_users.length;i++){if(_users[i].id===id){u=_users[i];break;}}if(!u)return;euId=id;document.getElementById('mTitle').textContent='사용자 수정';document.getElementById('mId').value=u.id;document.getElementById('mId').disabled=true;document.getElementById('mPw').value='';document.getElementById('mPw').placeholder='바꿀 때만 입력 (비우면 그대로)';document.getElementById('mNm').value=u.name;document.getElementById('mDp').value=u.dept;document.getElementById('mRk').value=u.rank;document.getElementById('mRo').value=u.role;document.getElementById('uModal').classList.add('open');}
 function closeUM(){document.getElementById('uModal').classList.remove('open');}
 function saveUser(){
   var id=document.getElementById('mId').value.trim();
@@ -2942,27 +2981,27 @@ function saveUser(){
   var dp=document.getElementById('mDp').value;
   var rk=document.getElementById('mRk').value;
   var ro=document.getElementById('mRo').value;
-  if(!id||!pw||!nm){showT('ID, PW, 이름은 필수입니다.','err');return;}
+  if(!id||!nm||(!euId&&!pw)){showT(euId?'이름은 필수입니다.':'ID, PW, 이름은 필수입니다.','err');return;}
   var i,uObj;
   if(!euId){
     for(i=0;i<_users.length;i++){if(_users[i].id===id){showT('이미 존재하는 ID입니다.','err');return;}}
-    uObj={id:id,pw:pw,name:nm,dept:dp,rank:rk,role:ro,status:'active',last:'-'};
+    uObj={id:id,name:nm,dept:dp,rank:rk,role:ro,status:'active',last:'-'};
     _users.push(uObj);
     showT('✔ 사용자가 추가되었습니다.','suc');
   } else {
     for(i=0;i<_users.length;i++){
       if(_users[i].id===euId){
-        _users[i].pw=pw;_users[i].name=nm;_users[i].dept=dp;_users[i].rank=rk;_users[i].role=ro;
+        _users[i].name=nm;_users[i].dept=dp;_users[i].rank=rk;_users[i].role=ro;
         uObj=_users[i];break;
       }
     }
     showT('✔ 수정되었습니다.','suc');
   }
-  if(HLB_API_URL&&uObj)fetch(HLB_API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({action:'saveUser'},uObj))});
+  if(HLB_API_URL&&uObj)hlbFetch(HLB_API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({action:'saveUser',pw:pw},uObj))});
   rUsers();closeUM();
 }
-function togU(id){var i;for(i=0;i<_users.length;i++){if(_users[i].id===id){_users[i].status=_users[i].status==='active'?'inactive':'active';if(HLB_API_URL)fetch(HLB_API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({action:'saveUser'},_users[i]))});break;}}rUsers();}
-function delU(id){if(!confirm('정말 삭제하시겠습니까?'))return;_users=_users.filter(function(u){return u.id!==id;});if(HLB_API_URL)fetch(HLB_API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'deleteUser',id:id})});rUsers();showT('✔ 삭제되었습니다.','suc');}
+function togU(id){var i;for(i=0;i<_users.length;i++){if(_users[i].id===id){_users[i].status=_users[i].status==='active'?'inactive':'active';if(HLB_API_URL)hlbFetch(HLB_API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({action:'saveUser'},_users[i]))});break;}}rUsers();}
+function delU(id){if(!confirm('정말 삭제하시겠습니까?'))return;_users=_users.filter(function(u){return u.id!==id;});if(HLB_API_URL)hlbFetch(HLB_API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'deleteUser',id:id})});rUsers();showT('✔ 삭제되었습니다.','suc');}
 
 function showT(msg,tp){var t=document.getElementById('toast');if(!t)return;t.textContent=msg;t.className='toast '+(tp||'');requestAnimationFrame(function(){t.classList.add('show');});setTimeout(function(){t.classList.remove('show');},2800);}
 
@@ -3378,7 +3417,7 @@ async function loadBulkWeekData(){
   // _gasWeeks가 없으면 먼저 주차 목록 로드
   if(_gasWeeks.length===0){
     try{
-      var wkListRes=await fetch(HLB_API_URL+'?action=getWeeks');
+      var wkListRes=await hlbFetch(HLB_API_URL+'?action=getWeeks');
       var wkListJson=await wkListRes.json();
       if(wkListJson.weeks) _gasWeeks=wkListJson.weeks.slice().sort();
     }catch(e){}
@@ -3389,7 +3428,7 @@ async function loadBulkWeekData(){
     // 이전 주 데이터 (전주 누계용) — 직전 주가 비어 있으면 마지막 데이터 주차 사용
     var prevJson=prevIso?_weekCache[prevIso]:null;
     if(prevIso&&!prevJson){
-      var res=await fetch(HLB_API_URL+'?action=getWeek&week='+encodeURIComponent(prevIso));
+      var res=await hlbFetch(HLB_API_URL+'?action=getWeek&week='+encodeURIComponent(prevIso));
       prevJson=await res.json();
       if(!prevJson.error) _weekCache[prevIso]=prevJson;
     }
@@ -3411,7 +3450,7 @@ async function loadBulkWeekData(){
     // 현재 주 데이터 (기입력값 채우기용)
     var currJson=_weekCache[currIso];
     if(!currJson){
-      var res2=await fetch(HLB_API_URL+'?action=getWeek&week='+encodeURIComponent(currIso));
+      var res2=await hlbFetch(HLB_API_URL+'?action=getWeek&week='+encodeURIComponent(currIso));
       currJson=await res2.json();
       if(!currJson.error) _weekCache[currIso]=currJson;
     }
@@ -3449,7 +3488,7 @@ async function loadBulkWeekData(){
     if(monthBaseIso){
       var baseJson=_weekCache[monthBaseIso];
       if(!baseJson){
-        var res3=await fetch(HLB_API_URL+'?action=getWeek&week='+encodeURIComponent(monthBaseIso));
+        var res3=await hlbFetch(HLB_API_URL+'?action=getWeek&week='+encodeURIComponent(monthBaseIso));
         baseJson=await res3.json();
         if(!baseJson.error) _weekCache[monthBaseIso]=baseJson;
       }
@@ -3570,7 +3609,7 @@ function saveBulkAll(){
     // ── Google Sheets 동시 저장 ──────────────────────────────────
     if(HLB_API_URL){
       if(sheetEntries.length>0){
-        fetch(HLB_API_URL,{
+        hlbFetch(HLB_API_URL,{
           method:'POST',
           headers:{'Content-Type':'text/plain;charset=utf-8'},
           body:JSON.stringify({action:'saveWeek',week:isoWeek,entries:sheetEntries})
@@ -3766,15 +3805,7 @@ window.onerror=function(msg,src,line,col,err){
 };
 document.addEventListener('DOMContentLoaded',function(){
   document.getElementById('loginScreen').classList.add('active');
-  // API URL이 설정된 경우 자동으로 최신 데이터 로드
-  if (HLB_API_URL) {
-    loadUsersFromAPI();
-    loadSheetData().then(function() {
-      // 주차 셀렉터 표시
-      var sel = document.getElementById('weekSelector');
-      if (sel) sel.style.display = '';
-    });
-  }
+  // 자료는 로그인 후 startData() 에서 불러온다
 });
 
 
@@ -3857,7 +3888,7 @@ async function loadTasksFromAPI() {
   if (body) body.innerHTML = '<tr><td colspan="8" style="text-align:center;padding:32px;color:var(--t3)">불러오는 중...</td></tr>';
   if (!HLB_API_URL) { renderTasks(); return; }
   try {
-    var res = await fetch(HLB_API_URL + '?action=getTaskState');
+    var res = await hlbFetch(HLB_API_URL + '?action=getTaskState');
     var json = await res.json();
     _taskState   = json.states  || {};
     _customTasks = json.custom  || [];
@@ -3873,7 +3904,7 @@ function saveTaskStateToAPI(code, data) {
   _taskState[code] = data;          // 낙관적 로컬 반영
   renderTasks();
   if (!HLB_API_URL) { showT('✔ 저장됨 (오프라인)','suc'); return; }
-  fetch(HLB_API_URL, {
+  hlbFetch(HLB_API_URL, {
     method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'},
     body: JSON.stringify({action:'saveTaskState', code:code,
       status:data.status, progress:data.progress, owner:data.owner,
@@ -3888,7 +3919,7 @@ function addCustomTaskToAPI(task) {
   _customTasks.push(task);          // 낙관적 로컬 반영
   renderTasks();
   if (!HLB_API_URL) { showT('✔ 과제 추가됨 (오프라인)','suc'); return; }
-  fetch(HLB_API_URL, {
+  hlbFetch(HLB_API_URL, {
     method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'},
     body: JSON.stringify({action:'addCustomTask',
       code:task.code, name:task.name, cat:task.cat, actions:task.actions, due:task.due})
@@ -4125,11 +4156,11 @@ async function loadMonthly(force){
   if(badge) badge.textContent = force ? '마스터 동기화 중…' : '불러오는 중…';
   try{
     if(force){
-      var rs = await fetch(HLB_API_URL+'?action=syncMaster');
+      var rs = await hlbFetch(HLB_API_URL+'?action=syncMaster');
       var sj = await rs.json();
       if(sj && sj.unmapped && sj.unmapped.length) console.warn('미매핑 법인:', sj.unmapped);
     }
-    var res = await fetch(HLB_API_URL+'?action=getMonthly');
+    var res = await hlbFetch(HLB_API_URL+'?action=getMonthly');
     var j   = await res.json();
     if(!j || !j.ok){ if(badge) badge.textContent='연동 실패: '+((j&&j.error)||'응답 없음'); return; }
     MDM = j;
@@ -4503,7 +4534,7 @@ async function ensureMasterBaseline(){
   if(!MDM){
     if(!HLB_API_URL) return null;
     try{
-      var res = await fetch(HLB_API_URL+'?action=getMonthly');
+      var res = await hlbFetch(HLB_API_URL+'?action=getMonthly');
       var j   = await res.json();
       if(!j || !j.ok){
         var b=document.getElementById('currentWeekBadge');
@@ -4570,7 +4601,7 @@ async function loadWeeklyBaseline(){
   var n=MDM.confirmedMonth;
   try{
     if(!_gasWeeks || !_gasWeeks.length){
-      var r0=await fetch(HLB_API_URL+'?action=getWeeks');
+      var r0=await hlbFetch(HLB_API_URL+'?action=getWeeks');
       var j0=await r0.json();
       if(j0 && j0.weeks) _gasWeeks=j0.weeks.slice().sort();
     }
@@ -4582,7 +4613,7 @@ async function loadWeeklyBaseline(){
     if(!target) return null;
     var j=_weekCache[target];
     if(!j){
-      var r=await fetch(HLB_API_URL+'?action=getWeek&week='+encodeURIComponent(target));
+      var r=await hlbFetch(HLB_API_URL+'?action=getWeek&week='+encodeURIComponent(target));
       j=await r.json();
       if(!j.error) _weekCache[target]=j;
     }
@@ -4917,7 +4948,7 @@ function loadNewsFromAPI(force, userRefresh) {
       return r.json();
     })
     .catch(function(){
-      return fetch(HLB_API_URL + '?action=getCachedNews')
+      return hlbFetch(HLB_API_URL + '?action=getCachedNews')
         .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
         .then(function(j){ if(!j || !j.news) throw new Error('캐시 없음'); return j; });
     })
