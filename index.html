@@ -1633,6 +1633,18 @@ async function applyCarryForward(selWeek) {
   try {
     if (!await ensureAllTrend()) return;
     var changed = false;
+    /* 금주 실적 보정 — 서버(getLatest)는 '전주에 입력이 없던 회사'의 전주 누계를 0 으로 잡아
+       금주 실적이 누계 전체가 되는 경우가 있다(예: 오리지널아카이브 W34 → W43 입력 시 23,556).
+       전주(직전 ISO 주차) 입력이 있을 때만 금주 = 금주 누계 − 전주 누계, 아니면 '-'.
+       주간 보고 메일과 같은 규칙. */
+    var prevIso = getPrevIsoWeekStr(selWeek);
+    PD.forEach(function(d) {
+      if (!_cwCodes[d.k]) return;
+      var pc = trendCumAtOrBefore(d.k, selWeek, true), pw = trendCumAtOrBefore._week;
+      var cur = _wkCum[d.k] || 0;
+      var fixed = (pc > 0 && pw === prevIso) ? (cur - pc) : 0;
+      if ((d.wa || 0) !== fixed) { d.wa = fixed; changed = true; }
+    });
     _allTrendCache.companyTrend.forEach(function(ct) {
       if (!ct || !ct.code) return;
       if (_cwCodes[ct.code]) return;            // 이번 주 입력이 있으면 그 값이 우선
@@ -4680,8 +4692,17 @@ var _moCh = {};              // Chart 인스턴스
 function moDC(id){ if(_moCh[id]){ try{_moCh[id].destroy();}catch(e){} _moCh[id]=null; } }
 // 경영기획팀 마스터는 '원' 단위로 들어온다. 화면 계산식은 전부 '백만원' 기준이라
 // 여기서 딱 한 번 환산한다. 두 번 나누는 사고를 막으려고 _norm 플래그를 둔다.
+/* ── 화면에서 숨기는 법인 ───────────────────────────────────
+   시트/마스터 데이터는 그대로 두고 대시보드 표시에서만 제외한다.
+   마스터를 불러오는 입구(normalizeMDM)에서 한 번 걸러내므로
+   경영실적·홈 계열사 현황·월간손익·랭킹·주간 실적 입력·AI 브리핑까지
+   전부 빠진다. 다시 보이게 하려면 해당 코드를 배열에서 지우면 된다. */
+var HIDE_CO = ['BIOSQ', 'BENECURE', 'ELIBRAND'];   // 바이오스퀘어·베네큐어·엘리브랜즈
+
 function normalizeMDM(m){
   if(!m || m._norm) return;
+  if(m.companies) m.companies = m.companies.filter(function(c){ return HIDE_CO.indexOf(c.code) < 0; });
+  if(m.divisions) m.divisions = m.divisions.filter(function(c){ return HIDE_CO.indexOf(c.code) < 0; });
   var K=['rev','op','revT','opT','revP','opP'];
   function scale(o){ K.forEach(function(k){
     if(Object.prototype.toString.call(o[k])==='[object Array]')
@@ -5194,6 +5215,7 @@ function rebuildPDFromMaster(){
   var next=[];
   MDM.companies.forEach(function(c){
     if(c.cat==='조정') return;
+    if(HIDE_CO.indexOf(c.code)>=0) return;   // 숨김 법인
     var cat=CAT_OVERRIDE[c.code]||c.cat;
     var g=Math.round(sum(c.revT,12)), p=Math.round(sum(c.revP,12));
     var moRev=Math.round(sum(c.rev,n)), op=Math.round(sum(c.op,n));

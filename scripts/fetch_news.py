@@ -3,11 +3,18 @@
 HLB그룹 주간 뉴스 수집 스크립트
 Google News RSS → news.json 저장
 GitHub Actions에서 20분마다 자동 실행
+
+※ Google 뉴스는 오래된 기사를 새로 색인하면서 게재일을 '오늘'로 바꿔 내보내는 경우가 있다
+  (예: 약업닷컴 2025년 기사가 2026.12에 '14시간 전'으로 노출).
+  그래서 기사 원문 주소를 찾아 원문의 실제 게재일을 확인하고, 7일보다 오래된 기사는 뺀다.
+  확인 결과는 news.json 의 "dates" 항목에 저장해 같은 기사를 다시 확인하지 않는다(대시보드는 "news" 항목만 읽음).
 """
 
 import json
+import os
 import re
 import sys
+import time
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -37,6 +44,8 @@ FILTER_KW = [
     # 날씨/비사업 관련
     '열대야', '폭염', '한파', '태풍', '호우', '폭설', '강풍',
     '주의보', '경보', '기상청', '날씨', '강수', '지진',
+    # 부고·지분 변동
+    '부고', '부친상', '모친상', '장인상', '빙부상', '별세', '지분율', '전환사채',
 ]
 
 def is_filtered_article(title):
@@ -121,6 +130,131 @@ def fetch_google_rss(query, max_items=5):
         print(f'  RSS 오류 [{query}]: {e}', file=sys.stderr)
         return []
 
+
+# ── 원문 게재일 확인 (Google 뉴스 재색인으로 날짜가 바뀐 옛 기사 걸러내기) ──
+UA_BROWSER = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+                            '(KHTML, like Gecko) Chrome/124.0 Safari/537.36'}
+CACHE_PATH = 'news.json'          # 확인 결과는 news.json 안 "dates" 에 보관 (워크플로 수정 불필요)
+MAX_CHECKS_PER_RUN = 30          # 한 번 실행에 새로 확인할 최대 기사 수
+DATE_PATTERNS = [
+    r'<meta[^>]+property=["\']article:published_time["\'][^>]+content=["\']([^"\']+)',
+    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']article:published_time',
+    r'<meta[^>]+name=["\'](?:pubdate|publishdate|date|article:published_time)["\'][^>]+content=["\']([^"\']+)',
+    r'"datePublished"\s*:\s*"([^"]+)"',
+    r'<time[^>]+datetime=["\']([^"\']+)',
+    # 국내 언론사 본문 표기: 「입력 2025-05-13 16:20」「등록 2026-12-18 오전 8:19」「기사입력 : 2026-12-18」 등
+    r'(?:기사입력시간|기사입력|입력|등록|승인|게재|작성일?)\s*[:：]?\s*(20\d\d[-./]\s?\d{1,2}[-./]\s?\d{1,2}(?:\s+\d{1,2}:\d{2})?)',
+]
+
+def load_cache():
+    try:
+        with open(CACHE_PATH, encoding='utf-8') as f:
+            return json.load(f).get('dates', {}) or {}
+    except Exception:
+        return {}
+
+def prune_cache(cache):
+    # 30일 지난 확인 결과는 정리
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
+    return {k: v for k, v in cache.items() if v.get('checkedAt', '') >= cutoff}
+
+def article_id(link):
+    m = re.search(r'/articles/([^?/]+)', link or '')
+    return m.group(1) if m else None
+
+def decode_google_link(link):
+    """Google 뉴스 링크 → 언론사 원문 주소"""
+    aid = article_id(link)
+    if not aid:
+        return None
+    req = urllib.request.Request('https://news.google.com/articles/' + aid, headers=UA_BROWSER)
+    with urllib.request.urlopen(req, timeout=15) as r:
+        if 'google.com/sorry' in r.geturl():
+            raise RuntimeError('google blocked')
+        page = r.read().decode('utf-8', 'ignore')
+    sg = re.search(r'data-n-a-sg="([^"]+)"', page)
+    ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+    if not (sg and ts):
+        return None
+    inner = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],'
+             '"X","X",1,[1,1,1],1,1,null,0,0,null,0],"%s",%s,"%s"]' % (aid, ts.group(1), sg.group(1)))
+    body = 'f.req=' + urllib.parse.quote(json.dumps([[['Fbv4je', inner]]]))
+    req = urllib.request.Request('https://news.google.com/_/DotsSplashUi/data/batchexecute',
+                                 data=body.encode(),
+                                 headers={**UA_BROWSER, 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        txt = r.read().decode('utf-8', 'ignore')
+    url = json.loads(json.loads(txt.split('\n\n')[1])[0][2])[1]
+    return url if isinstance(url, str) and url.startswith('http') else None
+
+def parse_any_date(s):
+    s = (s or '').strip()
+    m = re.match(r'(20\d\d)[-./](\d{1,2})[-./](\d{1,2})(?:[T ](\d{1,2}):(\d{2})(?::(\d{2}))?)?\s*([+-]\d{2}:?\d{2}|Z)?', s)
+    if not m:
+        return None
+    y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    hh, mi, ss = int(m.group(4) or 0), int(m.group(5) or 0), int(m.group(6) or 0)
+    tz = m.group(7)
+    if tz in (None, ''):
+        tzinfo = timezone(timedelta(hours=9))          # 국내 언론사는 시간대 표기가 없으면 한국시간
+    elif tz == 'Z':
+        tzinfo = timezone.utc
+    else:
+        sign = 1 if tz[0] == '+' else -1
+        tzinfo = timezone(sign * timedelta(hours=int(tz[1:3]), minutes=int(tz[-2:])))
+    try:
+        return datetime(y, mo, d, hh, mi, ss, tzinfo=tzinfo).astimezone(timezone.utc)
+    except ValueError:
+        return None
+
+def publisher_date(url):
+    """언론사 원문 페이지에서 게재일 추출"""
+    req = urllib.request.Request(url, headers=UA_BROWSER)
+    with urllib.request.urlopen(req, timeout=15) as r:
+        raw = r.read(600000)
+    page = raw.decode('utf-8', 'ignore')
+    if page.count('\ufffd') > 50:                      # EUC-KR 사이트
+        page = raw.decode('euc-kr', 'ignore')
+    for p in DATE_PATTERNS:
+        m = re.search(p, page, re.I)
+        if m:
+            dt = parse_any_date(m.group(1))
+            if dt:
+                return dt
+    return None
+
+def verify_dates(items, cache):
+    """각 기사의 원문 게재일 확인. 반환: 원문 기준 7일보다 오래된 기사를 뺀 목록"""
+    checks, blocked = 0, False
+    # 화면 맨 위에 오는 최신 날짜 기사부터 확인 (옛 기사가 '오늘'로 붙어 맨 위에 뜨는 문제라서)
+    for n in sorted(items, key=lambda x: x['pubDate'], reverse=True):
+        key = article_id(n['link']) or n['link']
+        c = cache.get(key)
+        if c is None and not blocked and checks < MAX_CHECKS_PER_RUN:
+            checks += 1
+            c = {'checkedAt': datetime.now(timezone.utc).isoformat(), 'title': n['title']}
+            try:
+                url = decode_google_link(n['link'])
+                if url:
+                    c['url'] = url
+                    dt = publisher_date(url)
+                    if dt:
+                        c['published'] = dt.isoformat()
+            except Exception as e:
+                if 'blocked' in str(e) or '429' in str(e):
+                    blocked = True          # Google이 막으면 이번 실행은 확인 중단(다음 실행에 재시도)
+                    print(f'  원문 확인 중단: {e}', file=sys.stderr)
+                    continue
+                print(f'  원문 확인 실패 [{n["title"][:30]}]: {e}', file=sys.stderr)
+            cache[key] = c
+            time.sleep(2)
+        if c:
+            n['url'] = c.get('url', '')
+            if c.get('published'):
+                n['published'] = datetime.fromisoformat(c['published'])
+    print(f'  원문 확인 {checks}건 신규' + (' (Google 차단으로 일부 보류)' if blocked else ''))
+    return items
+
 def main():
     print('HLB 뉴스 수집 시작...')
     all_news = []
@@ -153,6 +287,18 @@ def main():
     all_news = [n for n in all_news if n['pubDate'] and n['pubDate'] >= week_ago]
     print(f'7일 필터 후 {len(all_news)}건')
 
+    # ── 원문 게재일 확인: Google이 날짜를 새로 붙인 옛 기사 제외 ──
+    cache = load_cache()
+    all_news = verify_dates(all_news, cache)
+    stale = [n for n in all_news if n.get('published') and n['published'] < week_ago]
+    for n in stale:
+        print(f'  옛 기사 제외(원문 {n["published"]:%Y-%m-%d}): {n["title"][:40]}')
+    all_news = [n for n in all_news if not (n.get('published') and n['published'] < week_ago)]
+    for n in all_news:                       # 원문 게재일을 알면 그 날짜로 표시·정렬
+        if n.get('published'):
+            n['pubDate'] = n['published']
+    print(f'원문 날짜 확인 후 {len(all_news)}건')
+
     # ── 최신순 정렬 ──
     all_news.sort(key=lambda x: x['pubDate'] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
 
@@ -175,12 +321,15 @@ def main():
                 'link':    n['link'],
                 'source':  n['source'],
                 'pubDate': n['pubDate'].isoformat() if n['pubDate'] else '',
+                'published': n['published'].isoformat() if n.get('published') else '',
+                'url':     n.get('url', ''),
                 'query':   n['query']
             }
             for n in kept
         ],
         'fetchedAt': fetched_at,
-        'count': len(kept)
+        'count': len(kept),
+        'dates': prune_cache(cache)          # 원문 게재일 확인 결과(다음 실행·주간 보고 메일이 재사용)
     }
 
     # 저장소 루트 기준으로 news.json 저장
