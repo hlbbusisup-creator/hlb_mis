@@ -1,24 +1,12 @@
 {
   "news": [
     {
-      "title": "HLB제넥스, 1분기 사상 최대 매출액-영업익 '흑자전환' - 약업닷컴",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPclFWRWQ1a2JSSFFQQW42ekNnQUJkTVhsM21jLTllQTZYbHRsdzI5OTIxa0VZdnd6WlRMOHZvbU02M0s3WWllaGRkajg5RWJUZ01pZ29NalpOMVd0bEV1UEhKeTllSDd2WF9MZ2NjaU1xcUZjU2RtMHY5eGhoc3FLSm9JNk1LMi1KYXhnVmJrbzdFaVBnUlpUWjB1aFNlZVE?oc=5",
-      "source": "약업닷컴",
-      "pubDate": "2026-12-23T10:19:14+00:00",
-      "query": "HLB제넥스"
-    },
-    {
-      "title": "HLB파나진 바이오스퀘어, 호흡기 질환 진단키트 FDA 등록 - 약업닷컴",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZVN5WER1MnVNeFRhVmluV2pMWnpNRHZlM2VGT3hvTkswV3d3UnUwTDhwTFBxUWExTjZwbU1LMzVsa2hmclN4ZDl6MmVSWTRWWjl6anhQY3REbTFIcm9RenBIc25HLXh3NnotSFZrVnVOOEczV3Z2dkduTTBWd0V2VmhzbjBtYWlia1JUbU1aTjUteEtlWXlUZTBIc2dIR0hH?oc=5",
-      "source": "약업닷컴",
-      "pubDate": "2026-12-23T06:43:15+00:00",
-      "query": "HLB파나진"
-    },
-    {
       "title": "큐로셀·앱클론·HLB…'K CAR-T', 내년 성장 분수령 - PRESS9",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ?oc=5",
       "source": "PRESS9",
       "pubDate": "2026-12-23T04:00:00+00:00",
+      "published": "2026-12-23T04:00:00+00:00",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90840",
       "query": "HLB 임상"
     },
     {
@@ -26,6 +14,8 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lcm85NnU3LTl5QkJKVTNrVGZvSnBoLUhmWDB6YkZScTZwVEt3V2hybG9NMHpFdlFRdEFOVzVXQVZIbVQ3c05TVEl1TzdTbUtNZlV0Z1Vwc0lwaGx5elRpWjhhZ2F4Y0FZTEM5SThyV2NHdw?oc=5",
       "source": "메디코파마",
       "pubDate": "2026-12-22T21:45:00+00:00",
+      "published": "2026-12-22T21:45:00+00:00",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71049",
       "query": "HLB 임상"
     },
     {
@@ -33,6 +23,8 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VNFJQUEtxVlBxQjlWU1Z0eTU2ZHByOEh0YWxKX1hfUndwbThuU3Q3dXI2b0tMYnVEenN3TG1xR3UyQWVzYk1ycXdRcTIyRTdVR251LVJjdWUwYUh0UUNkNkotbmFQQQ?oc=5",
       "source": "PRESS9",
       "pubDate": "2026-12-22T06:19:07+00:00",
+      "published": "2026-12-22T06:19:07+00:00",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90761",
       "query": "HLB제약"
     },
     {
@@ -40,6 +32,8 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56ZzNNUWx1ZVNsQzcwaFRIcldBZGF1VENIQ09JZTMxU2Exa0Y3WTgtbnlpbTNtX1JuZnRNMlFwUklCVEZzNVVuazZ2cGp5aW82OEtYMnJCWkx1dw?oc=5",
       "source": "한국경제",
       "pubDate": "2026-12-22T00:31:36+00:00",
+      "published": "2026-12-22T00:31:36+00:00",
+      "url": "https://www.hankyung.com/article/202612224492i",
       "query": "HLB이노베이션"
     },
     {
@@ -47,6 +41,8 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hUW4wWG1QTVNiOE4tMko4NHdob2Q0Zi1ZMFhCcUs3LWVvcjFPTkZOQ3oxU25rc1hkeWZHRmRlMDdHWFR3eUhZY0pZeUs2UlB4UXdrVWtVQ0JFOVZV?oc=5",
       "source": "뉴스핌",
       "pubDate": "2026-12-21T23:30:00+00:00",
+      "published": "2026-12-21T23:30:00+00:00",
+      "url": "https://www.newspim.com/news/view/20261222000115",
       "query": "HLB 임상"
     },
     {
@@ -54,6 +50,8 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KbHMwMm4xLU9aSkpRTE1yd3pITi03anJZYXJxZXdEUXBZZVdmTDI5THpzekd2NzNKeWFoLXYzQ0NWbXBrdG5LTFNOTVlWSG0tdlJkYmRTRlpxd0sxOC0yekxKZFExRWZq0gFuQVVfeXFMTmNacVB3bXgtYkFuREVpYzE2QUQ1cjY2SFhLWm4zNnh6WEVxejZGXy1XU3VnLXR3cDVvTUFoY3kxdDRBT0NITG9fRHVCcXo4VXhIZHE4STViVGN6X05rQWVTTzRVOExUdWpaVnJOSEE?oc=5",
       "source": "머니투데이",
       "pubDate": "2026-12-21T23:22:02+00:00",
+      "published": "2026-12-21T23:22:02+00:00",
+      "url": "https://www.mt.co.kr/stock/2026/12/22/2026122208205831427",
       "query": "HLB이노베이션"
     },
     {
@@ -61,79 +59,206 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4d2lQbU10ZjQxeERYakZCaUgzSW15V3hjcUdOeEE3ck9HblIzazR4S096U3lFMnhvRWd3SVNFbTd0U0lDQ1hWUDM3Z1d0SVVBNC0yZnpkYlNfZG9UYVZoZ29lWFhEekdaV0Vhb2lRVkd3UQ?oc=5",
       "source": "메디코파마",
       "pubDate": "2026-12-21T22:10:00+00:00",
+      "published": "2026-12-21T22:10:00+00:00",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71020",
       "query": "HLB 계약"
-    },
-    {
-      "title": "HLB제넥스, 산업용 효소 넘어 단백질 식품 소재 공략 - 데일리팜",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rdkczLVBHMzM5WWlUSFVuMHlCVmhEUmNrS2RHeW9VUjl1ckZHWWhVWWZCY0cwWXZJbGE4YTBhWnlPcTVzTnozY2JQbDNzTzk5?oc=5",
-      "source": "데일리팜",
-      "pubDate": "2026-12-21T17:41:56+00:00",
-      "query": "HLB제넥스"
     },
     {
       "title": "HLB바이오 \"동물실험 없는 차세대 비임상시험 내년 시작\" - 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSTmhJZWdFZ3J6OC0xbE8xSzFPbzFSS3J3bHB6SXJseVpoak9sME5DdkJ3RU0tbGFpQjB1OFJxZnB2RXhfQ25mcFZqYXliTUMtMUFlZFhpRExYZw?oc=5",
       "source": "한국경제",
       "pubDate": "2026-12-21T08:30:28+00:00",
+      "published": "2026-12-21T08:30:28+00:00",
+      "url": "https://www.hankyung.com/article/2026122135681",
       "query": "HLB 임상"
+    },
+    {
+      "title": "HLB제넥스, 산업용 효소 넘어 단백질 식품 소재 공략 - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rdkczLVBHMzM5WWlUSFVuMHlCVmhEUmNrS2RHeW9VUjl1ckZHWWhVWWZCY0cwWXZJbGE4YTBhWnlPcTVzTnozY2JQbDNzTzk5?oc=5",
+      "source": "데일리팜",
+      "pubDate": "2026-12-21T04:09:08+00:00",
+      "published": "2026-12-21T04:09:08+00:00",
+      "url": "https://dailypharm.com/user/news/345954",
+      "query": "HLB제넥스"
     },
     {
       "title": "HLB 담관암 신약, 美 공식 출시…시장 안착 ‘시동’ - 에너지경제신문",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uMTRsZnZITmJOM0tLY1FyR3p0MXN1a3k4aEU2c3EwaTlhcGNGX2x1MGNjUnNaNXYtWjVTTXRrWTI3d2FyUjltQklqX2dKck1xSmFWNnRxUng5bzZVY3MzTi1LZw?oc=5",
       "source": "에너지경제신문",
       "pubDate": "2026-12-21T03:53:19+00:00",
+      "published": "2026-12-21T03:53:19+00:00",
+      "url": "https://www.ekn.kr/web/view.php?key=20261221026115335",
       "query": "HLB 신약"
-    },
-    {
-      "title": "[부고] 김기원(HLB오션테크 대표이사) 씨 부친상 - 서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wVnZlLUE1aENtR2c2QlFaQ3UzeWh3QXdFOXBUYTFkaTlZdTREMjVUNTVKWUQ4cjFGdm5SOF9vUm45SFhPWjJ0YVREVlJfd1IxekdHNWtKNGNHMEhZa0tFcmNOUjg?oc=5",
-      "source": "서울경제TV",
-      "pubDate": "2026-12-20T06:41:19+00:00",
-      "query": "HLB오션테크"
-    },
-    {
-      "title": "HLB펩, 동적 VI 괴리율 -6.11%…발동가 3,070원 - CBC뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8ycWx3anhUSm44UGV5SjlMOF9MQzJjMDkyWkZhMEp0N19Md3hvMjZOTE1SbzN6aTByUmx4Z19rWUEyWEQ3ZzlIc09VZ3VBOXBPeWk0RTdLekxyYTlIdlhQRHp4dw?oc=5",
-      "source": "CBC뉴스",
-      "pubDate": "2026-12-20T06:05:41+00:00",
-      "query": "HLB펩"
     },
     {
       "title": "\"환자는 아시아에 있는데\"…HLB '리픽투' 성패 가를 셈법 - 메디칼타임즈",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KWWJHNXRVM1lwanNiRUprRV9kdWpiUzZPMjhobDhUbU84UnZlSXRSeW1xQk1UVXVnSkcySUw3QktuSmlpZHg1dVZTYWxpNlIzdnc0N0Y5eEdXRlBHczlQY3ZGd1p1WktXYTFVUmpjZVpKWjA?oc=5",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-20T02:32:54+00:00",
+      "published": "",
+      "url": "https://www.medicaltimes.com/Mobile/News/NewsView.html?ID=1170919",
       "query": "HLB 허가"
-    },
-    {
-      "title": "HLB바이오스텝 자회사 크로엔, 'HLB바이오코드'로 사명 변경 - 약업신문",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2lTUE5mbl95NW9EUnFDZHV3RG9zN1c3SVBiSzNSOV8xS2NNVkt3TjdGeXBZT1p6NVJBY1JMT0NEUjFMWG5uSGp0anRLSUc3QTdwY0lhX3BPOVA1V0pWUnlKOUtpSDlVcnd3QVNYeUhQaEsyM1g5VUV0TS1aX1NNR3FFb01FYU5MSkhLc0JkV0pSaDhfTEM2dG53Nkl4YmVuOXc?oc=5",
-      "source": "약업신문",
-      "pubDate": "2026-12-19T20:56:57+00:00",
-      "query": "HLB바이오스텝"
-    },
-    {
-      "title": "HLB펩 랩센, ‘펩타이드 카밍 세럼’ 출시 - 약업신문",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3BaTjR4Q3h1NlY2dUNUdWRvSzhJWkU3YlJFUFhuNkVsNHQxSFpSMjNoM1BnOGNBaUt0dTdGVmJxRllrcmJOOFlvbEZmanB1LWNOX0xZSU9zUWNlNnE2TGZHSDRxaHY2Um1YS0F5dW05d3BfYXRLUHktQVpxT2JlZDkzY3RCZkgwb1hoLVZTYmFIWmdPbUtEREJsLWNzSTB2eS1KZXRDYTNCTEU5UWV5eFg2ZW43Nm1XT280a245WmExUHprekZvcFc1SQ?oc=5",
-      "source": "약업신문",
-      "pubDate": "2026-12-19T09:01:21+00:00",
-      "query": "HLB펩"
-    },
-    {
-      "title": "HLB·HLB생명과학, 합병 관련 온라인 주주간담회 개최 \"신약 사업권, 연구개발 역량 통합\" - MEDI:GATE NEWS",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YTzBETE5OTTMyQUkyemp1b29tMUtxOVRYYmpuSlFmWGU2MEhGQzBfTFlsSXhON3pfb0YxTEg4bXBsTmd4aFlZUy1LemhEZ3lVVnlWMS1vMmxZR0w5M3ZxSGhSQ3VsXzBkaDQ5dlB3?oc=5",
-      "source": "MEDI:GATE NEWS",
-      "pubDate": "2026-12-18T04:05:34+00:00",
-      "query": "HLB생명과학"
     },
     {
       "title": "현대요트, 중고요트 거래 플랫폼 론칭…30개 항목 현장 점검 - IT타임스",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13WkhfSjJ5TUc4WC1hTUxKa28yMllaMnBQeXVUXzdtM0EtZUhYb2hITFY0RFl2Mm1tWkNTMDlXazZEazJXX25KbENwNHBZWUR0MVpVbUlVbTZqZVVIb3loVEJfOGRvTUpw?oc=5",
       "source": "IT타임스",
       "pubDate": "2026-12-17T14:19:27+00:00",
+      "published": "",
+      "url": "",
       "query": "현대요트"
     }
   ],
-  "fetchedAt": "2026-12-23T22:50:56.906590+00:00",
-  "count": 19
+  "fetchedAt": "2026-12-24T01:18:57.962199+00:00",
+  "count": 12,
+  "dates": {
+    "CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ": {
+      "checkedAt": "2026-12-24T01:17:24.298149+00:00",
+      "title": "큐로셀·앱클론·HLB…'K CAR-T', 내년 성장 분수령 - PRESS9",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90840",
+      "published": "2026-12-23T04:00:00+00:00"
+    },
+    "CBMickFVX3lxTE5lcm85NnU3LTl5QkJKVTNrVGZvSnBoLUhmWDB6YkZScTZwVEt3V2hybG9NMHpFdlFRdEFOVzVXQVZIbVQ3c05TVEl1TzdTbUtNZlV0Z1Vwc0lwaGx5elRpWjhhZ2F4Y0FZTEM5SThyV2NHdw": {
+      "checkedAt": "2026-12-24T01:17:28.417911+00:00",
+      "title": "HLB 리보세라닙 병용, 中서 간암 수술 후 추가 투여 효과 검증 - 메디코파마",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71049",
+      "published": "2026-12-22T21:45:00+00:00"
+    },
+    "CBMiZkFVX3lxTE1VNFJQUEtxVlBxQjlWU1Z0eTU2ZHByOEh0YWxKX1hfUndwbThuU3Q3dXI2b0tMYnVEenN3TG1xR3UyQWVzYk1ycXdRcTIyRTdVR251LVJjdWUwYUh0UUNkNkotbmFQQQ": {
+      "checkedAt": "2026-12-24T01:17:32.818175+00:00",
+      "title": "HLB제약·HLB글로벌, 대한민국 강소기업대상서 나란히 수상 - PRESS9",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90761",
+      "published": "2026-12-22T06:19:07+00:00"
+    },
+    "CBMibEFVX3lxTE44alpCeWYwMWk2V3ZRUE9TY2dxTktXRzZEZHZXbV9CaHhHS2xHcnVkOWJwMHphZFFNNE1JNUd2N1loNEF3cnIxNHNUQzh6bHRyN3BUUzJ0c3lEWDlkX3ZDeGhzd0IwMk1mOVFrLdIBcEFVX3lxTE0xOEJ6WlVidTM2d3NLTkpHNmJWenNPYXBDZ3ZkMjlLcHpWT1JEU0t2M3V0bExXcUgxN3Nna255alJnVGdyQ3UtWGpsQjZlVGlGY1kxQzFoSU44cWRNemN6Y04wQkJzYUplNEg4M20yTEs": {
+      "checkedAt": "2026-12-24T01:17:36.728315+00:00",
+      "title": "HLB제약·HLB글로벌, ‘대한민국 강소기업대상’ 나란히 수상 - 더바이오",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31684",
+      "published": "2026-12-22T02:50:32+00:00"
+    },
+    "CBMibEFVX3lxTFBMMzZyYlBHejJseGdHTHBoWEUyd0g3M3UwVWpyMG1uTmlBamE2NVEtekpDdHZ2NlV6VkZyX3pjVjFndzVLZFF1VGNUZ3loMFF4TU91STRhWWY0bkFBWWdjZXFoblFsTFlLZXFLaA": {
+      "checkedAt": "2026-12-24T01:17:40.683506+00:00",
+      "title": "HLB제약·HLB글로벌, 대한민국 강소기업대상 나란히 수상 - 약사공론",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551853",
+      "published": "2026-12-22T02:13:00+00:00"
+    },
+    "CBMiakFVX3lxTE9pd3BHVDdpWkE4VnVCdlcwdVJFVUlLNlR4dnJkZHBJOG14aTNjdl90dThXV3I1eGxDZ2NXdG9EcWZ6TzFWZHM2R2RFckVHNnMzRWY1WU11ZmlKTnZObHJqYVB3Y2NRN3FPb0E": {
+      "checkedAt": "2026-12-24T01:17:44.934300+00:00",
+      "title": "[제약브리핑] HLB제약·HLB글로벌, 대한민국 강소기업대상 수상 외 - 서울파이낸스",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646440",
+      "published": "2026-12-22T01:13:52+00:00"
+    },
+    "CBMibEFVX3lxTFBlRVBZdlEyeEJEYzVoSDYtOHE0OTNmOUUwak8xYl85UWc3RzdFTHpPU2hQbDZ5YTBsSlZxU2JmbWdJMVN5NUc4MVZJVVJVNHpKTTFDdWJ6VUQwZDBfV0FnUkdyMjlyUEwybG5HVA": {
+      "checkedAt": "2026-12-24T01:17:48.705340+00:00",
+      "title": "HLB제약·HLB글로벌, '대한민국 강소기업대상'서 국회의장상·장관상 수상 - 팜뉴스",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=309161",
+      "published": "2026-12-22T00:58:06+00:00"
+    },
+    "CBMiWkFVX3lxTE56ZzNNUWx1ZVNsQzcwaFRIcldBZGF1VENIQ09JZTMxU2Exa0Y3WTgtbnlpbTNtX1JuZnRNMlFwUklCVEZzNVVuazZ2cGp5aW82OEtYMnJCWkx1dw": {
+      "checkedAt": "2026-12-24T01:17:52.735454+00:00",
+      "title": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\" - 한국경제",
+      "url": "https://www.hankyung.com/article/202612224492i",
+      "published": "2026-12-22T00:31:36+00:00"
+    },
+    "CBMiXEFVX3lxTE5hUW4wWG1QTVNiOE4tMko4NHdob2Q0Zi1ZMFhCcUs3LWVvcjFPTkZOQ3oxU25rc1hkeWZHRmRlMDdHWFR3eUhZY0pZeUs2UlB4UXdrVWtVQ0JFOVZV": {
+      "checkedAt": "2026-12-24T01:17:55.335731+00:00",
+      "title": "[모닝 리포트] \"HLB이노베이션, 혈액암 임상 성과에 목표가↑\" - 뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261222000115",
+      "published": "2026-12-21T23:30:00+00:00"
+    },
+    "CBMiaEFVX3lxTE9KbHMwMm4xLU9aSkpRTE1yd3pITi03anJZYXJxZXdEUXBZZVdmTDI5THpzekd2NzNKeWFoLXYzQ0NWbXBrdG5LTFNOTVlWSG0tdlJkYmRTRlpxd0sxOC0yekxKZFExRWZq0gFuQVVfeXFMTmNacVB3bXgtYkFuREVpYzE2QUQ1cjY2SFhLWm4zNnh6WEVxejZGXy1XU3VnLXR3cDVvTUFoY3kxdDRBT0NITG9fRHVCcXo4VXhIZHE4STViVGN6X05rQWVTTzRVOExUdWpaVnJOSEE": {
+      "checkedAt": "2026-12-24T01:17:59.325274+00:00",
+      "title": "HLB이노베이션, 치료제 개발 순항…목표가↑-현대차 - 머니투데이",
+      "url": "https://www.mt.co.kr/stock/2026/12/22/2026122208205831427",
+      "published": "2026-12-21T23:22:02+00:00"
+    },
+    "CBMickFVX3lxTFB4d2lQbU10ZjQxeERYakZCaUgzSW15V3hjcUdOeEE3ck9HblIzazR4S096U3lFMnhvRWd3SVNFbTd0U0lDQ1hWUDM3Z1d0SVVBNC0yZnpkYlNfZG9UYVZoZ29lWFhEekdaV0Vhb2lRVkd3UQ": {
+      "checkedAt": "2026-12-24T01:18:01.970498+00:00",
+      "title": "HLB 리픽투, 美 공보험 내년 4월 의무급여 가능…1분기 적용 여지도 - 메디코파마",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71020",
+      "published": "2026-12-21T22:10:00+00:00"
+    },
+    "CBMiUEFVX3lxTE9rdkczLVBHMzM5WWlUSFVuMHlCVmhEUmNrS2RHeW9VUjl1ckZHWWhVWWZCY0cwWXZJbGE4YTBhWnlPcTVzTnozY2JQbDNzTzk5": {
+      "checkedAt": "2026-12-24T01:18:05.742265+00:00",
+      "title": "HLB제넥스, 산업용 효소 넘어 단백질 식품 소재 공략 - 데일리팜",
+      "url": "https://dailypharm.com/user/news/345954",
+      "published": "2026-12-21T04:09:08+00:00"
+    },
+    "CBMiaEFVX3lxTE4zMFp3ckF3NkJDZ0hlV1AwemQxczFxQjhVeW9JQzB3NE9od1M5UldrYVl1OWlnVmRXNmZaMXJ5elBOQXpmN0dOVnQwMUlDMUtQMjQ2NDIxWE11dGszNUt6M01HbUxXZnRn": {
+      "checkedAt": "2026-12-24T01:18:09.781997+00:00",
+      "title": "HLB제넥스, 단백질 소재 사업 시장 공략...'서비푸드'와 MOU 체결 - 팍스경제TV",
+      "url": "https://www.paxetv.com/news/articleView.html?idxno=289997",
+      "published": "2026-12-20T15:00:00+00:00"
+    },
+    "CBMiWkFVX3lxTFBSTmhJZWdFZ3J6OC0xbE8xSzFPbzFSS3J3bHB6SXJseVpoak9sME5DdkJ3RU0tbGFpQjB1OFJxZnB2RXhfQ25mcFZqYXliTUMtMUFlZFhpRExYZw": {
+      "checkedAt": "2026-12-24T01:18:13.552911+00:00",
+      "title": "HLB바이오 \"동물실험 없는 차세대 비임상시험 내년 시작\" - 한국경제",
+      "url": "https://www.hankyung.com/article/2026122135681",
+      "published": "2026-12-21T08:30:28+00:00"
+    },
+    "CBMiY0FVX3lxTE9uMTRsZnZITmJOM0tLY1FyR3p0MXN1a3k4aEU2c3EwaTlhcGNGX2x1MGNjUnNaNXYtWjVTTXRrWTI3d2FyUjltQklqX2dKck1xSmFWNnRxUng5bzZVY3MzTi1LZw": {
+      "checkedAt": "2026-12-24T01:18:15.829466+00:00",
+      "title": "HLB 담관암 신약, 美 공식 출시…시장 안착 ‘시동’ - 에너지경제신문",
+      "url": "https://www.ekn.kr/web/view.php?key=20261221026115335",
+      "published": "2026-12-21T03:53:19+00:00"
+    },
+    "CBMibEFVX3lxTFBpZnRCNjlpRmJRVzJEU2U2X2twZnIyVHBUR1FxWnV2Ukp2NE1RWnFObHFMTWJQTk9FaXlqcnlhSzRaYm5IaXVIcGpUV2FsWElucjhoeXlHWUJSSkNHY2RhMHVzXy1URi04bzZKVdIBcEFVX3lxTFBtaTNPRV9ET2lndlJITlMteldZeUY5RVk3UUVmWWJ0Z3Y0UE9JTlBISzkzY2c2YjRfdWdEaWx3SWc5c1paemFjQngtUUg3OUNLNFFBTFlZZjd1WkluVHpLLTZnWV94clhZTFFieTd0VGE": {
+      "checkedAt": "2026-12-24T01:18:19.564471+00:00",
+      "title": "HLB제넥스, 서비푸드와 ‘닭 유래 단백질 소재 사업화’ MOU 체결 - 더바이오",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31624",
+      "published": "2026-12-21T01:52:21+00:00"
+    },
+    "CBMiXEFVX3lxTE1ySVBkWHJvZEUxT2E4QW9BeWhNSFZ5VXplbDBBTXpkcDBTLWxOeU9ZSFR4bTNXaE1Bc0tHZEp3dTFaR0pibjlHdVA2QVBsejUyMU5VQ2hnalViZ0ct": {
+      "checkedAt": "2026-12-24T01:18:23.469282+00:00",
+      "title": "HLB제넥스, 서비푸드와 단백질 소재 공동 사업화 - 뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261221000284",
+      "published": "2026-12-21T01:21:00+00:00"
+    },
+    "CBMibEFVX3lxTFB0aGdyVnF2U1pNY29TSHFNYV9maFpEdmVrMnptNGtibGR2OWNvNHhEajJtbEwyRzVTWkMzS0pBVDl5NGpiMGxEWUVYdFdZcFp6RE1RTEVhaExsV195VnZoV195QzJ3MnJFcms3WQ": {
+      "checkedAt": "2026-12-24T01:18:27.360675+00:00",
+      "title": "HLB제넥스, 효소 기술 식품 분야로 확장…서비푸드와 단백질 소재 개발 협력 - 메디컬투데이",
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632867",
+      "published": "2026-12-21T00:57:18+00:00"
+    },
+    "CBMiY0FVX3lxTE8ycWx3anhUSm44UGV5SjlMOF9MQzJjMDkyWkZhMEp0N19Md3hvMjZOTE1SbzN6aTByUmx4Z19rWUEyWEQ3ZzlIc09VZ3VBOXBPeWk0RTdLekxyYTlIdlhQRHp4dw": {
+      "checkedAt": "2026-12-24T01:18:31.224827+00:00",
+      "title": "HLB펩, 동적 VI 괴리율 -6.11%…발동가 3,070원 - CBC뉴스",
+      "url": "https://cbci.co.kr/news/articleView.html?idxno=624722",
+      "published": "2026-11-09T01:55:16+00:00"
+    },
+    "CBMic0FVX3lxTE1KWWJHNXRVM1lwanNiRUprRV9kdWpiUzZPMjhobDhUbU84UnZlSXRSeW1xQk1UVXVnSkcySUw3QktuSmlpZHg1dVZTYWxpNlIzdnc0N0Y5eEdXRlBHczlQY3ZGd1p1WktXYTFVUmpjZVpKWjA": {
+      "checkedAt": "2026-12-24T01:18:35.385704+00:00",
+      "title": "\"환자는 아시아에 있는데\"…HLB '리픽투' 성패 가를 셈법 - 메디칼타임즈",
+      "url": "https://www.medicaltimes.com/Mobile/News/NewsView.html?ID=1170919"
+    },
+    "CBMickFVX3lxTFByOU5GSW9GY1hsN3BrSEVUVm9XRk9Pa1hXQWpwY2ZTYktGXzJaSW5SY2NudlFzN0hIc2Mzc0xTVUhBRnZZRGszajlCMEpvekNmejJhX1c4ZDhqcnhBbG1OUXJpQjhCV1FiTXFySGtWRHZPZw": {
+      "checkedAt": "2026-12-24T01:18:40.151751+00:00",
+      "title": "HLB 간암 신약 FDA 본심사 재개…내년 4월 결론 - 메디칼타임즈",
+      "url": "https://www.medicaltimes.com/Users/News/NewsView.html?ID=1171608"
+    },
+    "CBMiogFBVV95cUxNa2lTUE5mbl95NW9EUnFDZHV3RG9zN1c3SVBiSzNSOV8xS2NNVkt3TjdGeXBZT1p6NVJBY1JMT0NEUjFMWG5uSGp0anRLSUc3QTdwY0lhX3BPOVA1V0pWUnlKOUtpSDlVcnd3QVNYeUhQaEsyM1g5VUV0TS1aX1NNR3FFb01FYU5MSkhLc0JkV0pSaDhfTEM2dG53Nkl4YmVuOXc": {
+      "checkedAt": "2026-12-24T01:18:45.056741+00:00",
+      "title": "HLB바이오스텝 자회사 크로엔, 'HLB바이오코드'로 사명 변경 - 약업신문",
+      "url": "http://m.yakup.com/news/index.html/?mode=view&pmode=&cat=all&cat2=1&cat3=&nid=294079&num_start=16832",
+      "published": "2024-05-09T06:06:00+00:00"
+    },
+    "CBMiywFBVV95cUxPV3BaTjR4Q3h1NlY2dUNUdWRvSzhJWkU3YlJFUFhuNkVsNHQxSFpSMjNoM1BnOGNBaUt0dTdGVmJxRllrcmJOOFlvbEZmanB1LWNOX0xZSU9zUWNlNnE2TGZHSDRxaHY2Um1YS0F5dW05d3BfYXRLUHktQVpxT2JlZDkzY3RCZkgwb1hoLVZTYmFIWmdPbUtEREJsLWNzSTB2eS1KZXRDYTNCTEU5UWV5eFg2ZW43Nm1XT280a245WmExUHprekZvcFc1SQ": {
+      "checkedAt": "2026-12-24T01:18:48.192992+00:00",
+      "title": "HLB펩 랩센, ‘펩타이드 카밍 세럼’ 출시 - 약업신문",
+      "url": "http://m.yakup.com/news/index.html/mode=view&cat=14&nid=173738?mode=view&pmode=clist&cat=all&cat2=2&cat3=&nid=325267&num_start=5776",
+      "published": "2026-03-27T00:39:00+00:00"
+    },
+    "CBMibkFVX3lxTE1YTzBETE5OTTMyQUkyemp1b29tMUtxOVRYYmpuSlFmWGU2MEhGQzBfTFlsSXhON3pfb0YxTEg4bXBsTmd4aFlZUy1LemhEZ3lVVnlWMS1vMmxZR0w5M3ZxSGhSQ3VsXzBkaDQ5dlB3": {
+      "checkedAt": "2026-12-24T01:18:51.292450+00:00",
+      "title": "HLB·HLB생명과학, 합병 관련 온라인 주주간담회 개최 \"신약 사업권, 연구개발 역량 통합\" - MEDI:GATE NEWS",
+      "url": "https://m.medigatenews.com/news/1381554444?category=shortnews",
+      "published": "2026-11-26T12:42:00+00:00"
+    },
+    "CBMiV0FVX3lxTE54b1VRUm1sTkh3TE9HQUZBV1ZnXy1XazJITlh6YmRBMzdNQnJlcTJIR1ZCSFAtaHQ0cWJlUzl6WGRyUl9ucS1MdFR1QTlYMnVUNWtNWjVhMA": {
+      "checkedAt": "2026-12-24T01:18:54.504000+00:00",
+      "title": "HLB 엘레바, 담관암 신약 ‘리픽투’ 美 출시 - 바이오스펙테이터",
+      "url": "https://www.biospectator.com/news/view/30765",
+      "published": "2026-12-18T03:38:00+00:00"
+    }
+  }
 }
