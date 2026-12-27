@@ -1,6 +1,24 @@
 {
   "news": [
     {
+      "title": "\"끝까지 가봤지만\"…임상3상 마지막 문턱서 쓴맛[K-바이오 성적표②] - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FOGRTSmFoMm9tS0NhTWFmYjlUSVpZNERaUjEzOG5zSWZmZDBjTVZHaUVOcW12R2M0X2kxeWd1c2FFLTlBZk1jQXNKYVRrd3F6SGNJcUptbTlEeElVcjRod9IBeEFVX3lxTE9NZzIzcjFUY2t4TEE5dTZBQnZxZF9lcGprWC1Pc1lHek1XMTZLQVlvUnZTWnVxczB5LXdFV1pCTEg0VVdHV0lrX1dCQ1U2bU1PNG5aUFlhaUNqQld3V29ORmxybHBhUVhlRmFhV1VNdVpWS19jMjhHUw?oc=5",
+      "source": "뉴시스",
+      "pubDate": "2026-12-27T05:24:24+00:00",
+      "published": "2026-12-27T05:24:24+00:00",
+      "url": "https://www.newsis.com/view/NISX20261224_0003923408",
+      "query": "HLB 임상"
+    },
+    {
+      "title": "HLB제넥스 3%대 내림·HLB이노베이션 1%대 오름…HLB 그룹주 종목별 등락 갈렸다 - CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DUTF3bExjWmU3NWRIR0QtZWoyOW1yOWVqTEpVOUU5U1hGNW84c2E1WS1sQ2E0aVlMbEp5c21iNUR2QkVUM0d6VTVpQXotdWpGdVo3Z3dqT1Q4TTFqd2o5OVZKTU1WRWl0?oc=5",
+      "source": "CBC뉴스",
+      "pubDate": "2026-12-27T00:33:29+00:00",
+      "published": "2026-12-27T00:33:29+00:00",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639407",
+      "query": "HLB이노베이션"
+    },
+    {
       "title": "HLB제약·HLB글로벌, 대한민국 강소기업대상 수상 - 메디포뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kQWtuZ1pZOHY1RUpyak9VREZuSnhtaUp0V2FZOTBQcUN3VExuaG1BYmJlUmVmRHpnUDhBa2dEWUxLVTM4SWRxSktENDhoVWxxS2ljWldkcENINWZBdmZ1SFVyTFU?oc=5",
       "source": "메디포뉴스",
@@ -17,15 +35,6 @@
       "published": "2026-12-24T09:54:10+00:00",
       "url": "https://www.datatooza.com/article/20261224185410299452ef31485b_80",
       "query": "신화어드밴스"
-    },
-    {
-      "title": "HLB 리보세라닙 병용, 中서 간암 수술 후 추가 투여 효과 검증 - 메디코파마",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lcm85NnU3LTl5QkJKVTNrVGZvSnBoLUhmWDB6YkZScTZwVEt3V2hybG9NMHpFdlFRdEFOVzVXQVZIbVQ3c05TVEl1TzdTbUtNZlV0Z1Vwc0lwaGx5elRpWjhhZ2F4Y0FZTEM5SThyV2NHdw?oc=5",
-      "source": "메디코파마",
-      "pubDate": "2026-12-22T21:45:00+00:00",
-      "published": "2026-12-22T21:45:00+00:00",
-      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71049",
-      "query": "HLB 임상"
     },
     {
       "title": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\" - 한국경제",
@@ -82,8 +91,8 @@
       "query": "HLB제넥스"
     }
   ],
-  "fetchedAt": "2026-12-27T02:43:51.639060+00:00",
-  "count": 9,
+  "fetchedAt": "2026-12-27T09:30:56.791029+00:00",
+  "count": 10,
   "dates": {
     "CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ": {
       "checkedAt": "2026-12-24T01:17:24.298149+00:00",
@@ -387,6 +396,18 @@
       "title": "HLB 美자회사 엘레바테라퓨틱스, 담관암 신약 ‘리픽투’ 상업화 개시 - 블로터",
       "url": "https://www.bloter.net/news/articleView.html?idxno=681642",
       "published": "2026-12-21T02:07:04+00:00"
+    },
+    "CBMiYEFVX3lxTE5FOGRTSmFoMm9tS0NhTWFmYjlUSVpZNERaUjEzOG5zSWZmZDBjTVZHaUVOcW12R2M0X2kxeWd1c2FFLTlBZk1jQXNKYVRrd3F6SGNJcUptbTlEeElVcjRod9IBeEFVX3lxTE9NZzIzcjFUY2t4TEE5dTZBQnZxZF9lcGprWC1Pc1lHek1XMTZLQVlvUnZTWnVxczB5LXdFV1pCTEg0VVdHV0lrX1dCQ1U2bU1PNG5aUFlhaUNqQld3V29ORmxybHBhUVhlRmFhV1VNdVpWS19jMjhHUw": {
+      "checkedAt": "2026-12-27T09:30:50.051076+00:00",
+      "title": "\"끝까지 가봤지만\"…임상3상 마지막 문턱서 쓴맛[K-바이오 성적표②] - 뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261224_0003923408",
+      "published": "2026-12-27T05:24:24+00:00"
+    },
+    "CBMiaEFVX3lxTE5DUTF3bExjWmU3NWRIR0QtZWoyOW1yOWVqTEpVOUU5U1hGNW84c2E1WS1sQ2E0aVlMbEp5c21iNUR2QkVUM0d6VTVpQXotdWpGdVo3Z3dqT1Q4TTFqd2o5OVZKTU1WRWl0": {
+      "checkedAt": "2026-12-27T09:30:52.851249+00:00",
+      "title": "HLB제넥스 3%대 내림·HLB이노베이션 1%대 오름…HLB 그룹주 종목별 등락 갈렸다 - CBC뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639407",
+      "published": "2026-12-27T00:33:29+00:00"
     }
   }
 }
