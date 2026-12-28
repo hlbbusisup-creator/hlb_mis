@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "title": "HLB테라퓨틱스, 병합 전 9,467만주로 정정…병합 후 947만주 - 파이낸스투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1abTN2Zm1aWlhxbHFDZ29hdDJGTnExYWl4SlkyM2U2bmxrZjdtdVB4X2doRG9rR2k5WEl2akVGQy1INFN6TWx3VVlfaHM2dXBSaFhwRzFjTDFwSmt4VEgtSlc0Q1lrNGd3VHk3QQ?oc=5",
+      "source": "파이낸스투데이",
+      "pubDate": "2026-12-28T08:08:11+00:00",
+      "published": "2026-12-28T08:08:11+00:00",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412169",
+      "query": "HLB테라퓨틱스"
+    },
+    {
       "title": "HLB그룹 진양곤 의장, HLB이노베이션 주식 추가 매수…올해 개인·법인 63만주 매입 - 아시아경제",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTRXh0ZDQySEFYMzZkNEtoTzJhWEM0ZEptZWVmekFYeFRmR3VCMTgyOGltYXdtdkxuck5YVGNpRWRETUMtckx5cWlfV0k2dmQzdTkxX0R4NjFQLUpjUXZFUA?oc=5",
       "source": "아시아경제",
@@ -17,15 +26,6 @@
       "published": "2026-12-27T05:24:24+00:00",
       "url": "https://www.newsis.com/view/NISX20261224_0003923408",
       "query": "HLB 임상"
-    },
-    {
-      "title": "HLB제넥스 3%대 내림·HLB이노베이션 1%대 오름…HLB 그룹주 종목별 등락 갈렸다 - CBC뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DUTF3bExjWmU3NWRIR0QtZWoyOW1yOWVqTEpVOUU5U1hGNW84c2E1WS1sQ2E0aVlMbEp5c21iNUR2QkVUM0d6VTVpQXotdWpGdVo3Z3dqT1Q4TTFqd2o5OVZKTU1WRWl0?oc=5",
-      "source": "CBC뉴스",
-      "pubDate": "2026-12-27T00:33:29+00:00",
-      "published": "2026-12-27T00:33:29+00:00",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639407",
-      "query": "HLB제넥스"
     },
     {
       "title": "HLB제약·HLB글로벌, 대한민국 강소기업대상 수상 - 메디포뉴스",
@@ -55,15 +55,6 @@
       "query": "HLB 임상"
     },
     {
-      "title": "[모닝 리포트] \"HLB이노베이션, 혈액암 임상 성과에 목표가↑\" - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hUW4wWG1QTVNiOE4tMko4NHdob2Q0Zi1ZMFhCcUs3LWVvcjFPTkZOQ3oxU25rc1hkeWZHRmRlMDdHWFR3eUhZY0pZeUs2UlB4UXdrVWtVQ0JFOVZV?oc=5",
-      "source": "뉴스핌",
-      "pubDate": "2026-12-21T23:30:00+00:00",
-      "published": "2026-12-21T23:30:00+00:00",
-      "url": "https://www.newspim.com/news/view/20261222000115",
-      "query": "HLB 임상"
-    },
-    {
       "title": "HLB 리픽투, 美 공보험 내년 4월 의무급여 가능…1분기 적용 여지도 - 메디코파마",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4d2lQbU10ZjQxeERYakZCaUgzSW15V3hjcUdOeEE3ck9HblIzazR4S096U3lFMnhvRWd3SVNFbTd0U0lDQ1hWUDM3Z1d0SVVBNC0yZnpkYlNfZG9UYVZoZ29lWFhEekdaV0Vhb2lRVkd3UQ?oc=5",
       "source": "메디코파마",
@@ -73,8 +64,8 @@
       "query": "HLB 계약"
     }
   ],
-  "fetchedAt": "2026-12-28T08:00:28.559067+00:00",
-  "count": 8,
+  "fetchedAt": "2026-12-28T18:56:08.480533+00:00",
+  "count": 7,
   "dates": {
     "CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ": {
       "checkedAt": "2026-12-24T01:17:24.298149+00:00",
@@ -402,6 +393,18 @@
       "title": "HLB그룹 진양곤 의장, HLB이노베이션 주식 추가 매수…올해 개인·법인 63만주 매입 - 아시아경제",
       "url": "https://www.asiae.co.kr/article/2026122816041215526",
       "published": "2026-12-28T07:04:12+00:00"
+    },
+    "CBMixAFBVV95cUxPRWRXLUFjR3UxSjduSzFZWUM5Z3cwTjNXaHJuTkdlUVZfdXJDR0toa05uZUdQa1JmSnRpdUZNZHNTMmtna0drUUc1R0pRRV9JaGhGX0wxb0lxLXE2UFBxaUpUSkJoX0FUWlB0ZGJJUmtJOUpvV18xc1NsQ05vdkxaSmpXUFNKUlNLTXJhcE8xelg2WGRkTWNUMTYyU05kdHRKYmx3VDAxYXVLM0hqamIzalNuTVlhTXR1SHFjWnVWTEpsQjNm": {
+      "checkedAt": "2026-12-28T18:56:01.394681+00:00",
+      "title": "FDA, HLB '리보세라닙+캄렐리주맙' CRL 정식 공개 - 약업신문",
+      "url": "http://m.yakup.com/news/index.html/mode=view&cat=14&nid=173738?mode=view&pmode=&cat=all&cat2=1&cat3=&nid=315642&num_start=7866",
+      "published": "2025-09-05T02:56:00+00:00"
+    },
+    "CBMibEFVX3lxTE1abTN2Zm1aWlhxbHFDZ29hdDJGTnExYWl4SlkyM2U2bmxrZjdtdVB4X2doRG9rR2k5WEl2akVGQy1INFN6TWx3VVlfaHM2dXBSaFhwRzFjTDFwSmt4VEgtSlc0Q1lrNGd3VHk3QQ": {
+      "checkedAt": "2026-12-28T18:56:04.588055+00:00",
+      "title": "HLB테라퓨틱스, 병합 전 9,467만주로 정정…병합 후 947만주 - 파이낸스투데이",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412169",
+      "published": "2026-12-28T08:08:11+00:00"
     }
   }
 }
