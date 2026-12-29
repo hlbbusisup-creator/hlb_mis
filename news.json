@@ -1,13 +1,49 @@
 {
   "news": [
     {
-      "title": "HLB테라퓨틱스, 병합 전 9,467만주로 정정…병합 후 947만주 - 파이낸스투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1abTN2Zm1aWlhxbHFDZ29hdDJGTnExYWl4SlkyM2U2bmxrZjdtdVB4X2doRG9rR2k5WEl2akVGQy1INFN6TWx3VVlfaHM2dXBSaFhwRzFjTDFwSmt4VEgtSlc0Q1lrNGd3VHk3QQ?oc=5",
-      "source": "파이낸스투데이",
-      "pubDate": "2026-12-28T08:08:11+00:00",
-      "published": "2026-12-28T08:08:11+00:00",
-      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412169",
-      "query": "HLB테라퓨틱스"
+      "title": "HLB글로벌, 계열사 오리지널아카이브 지분 51.00% 41억원에 취득 - 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LaTZ5MW5Ydk8xSnJ4bmthSkZNSTFoYlpqLVR5dWdtNldESXJ4WkNpNnZ6SDQwUnE5MFBDWmxOYWZoOHNhd3J4VTh2QUhfY1d4Y1BzZUI3WmkyQlltVkdlVzZxbUtXTzQxR1RLd2lMZU1qSTk3eE5rNE5aNA?oc=5",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-29T07:41:07+00:00",
+      "published": "2026-12-29T07:41:07+00:00",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=726148",
+      "query": "오리지널아카이브"
+    },
+    {
+      "title": "HLB제넥스 등, HLB펩 지분 53.73%로 확대 - 데이터투자",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qalVROUdSSnRsS3UyVV9MbGZvQzFBNUN2THdobUNyQXBmVFpqSkhGT3NvaHM1NlBZVkZ6SmstV2VNM0g3RjRpS1lwY2p0OFBRVzRJdGotV1VJX1hCSmtJN0N6a3c3azB0YVJXT29heE1VWVU?oc=5",
+      "source": "데이터투자",
+      "pubDate": "2026-12-29T04:27:37+00:00",
+      "published": "2026-12-29T04:27:37+00:00",
+      "url": "https://www.datatooza.com/article/20261229132737206652ef390f80_80",
+      "query": "HLB제넥스"
+    },
+    {
+      "title": "시작도 안 한 신약 플랫폼이 5000억?… HLB 합병가치 논란 - 히트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnY1lRWU55eWNDdXVPaDJyMUprZzBMWHNkZVNGY1ZmLWVEaWJVSFpGVEl1ZHd3YUVoN28wUm5PbkFIU1RuVE1zZzFxTnNFZFk4YmFoUEVwbmNZWDNVSUpGekZ0NnJka1R1d25R?oc=5",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-29T03:00:00+00:00",
+      "published": "2026-12-29T03:00:00+00:00",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82128",
+      "query": "HLB 신약"
+    },
+    {
+      "title": "HLB '리픽투' FDA 넘었다… 담관암 치료제로 '새역사' - 메디칼타임즈",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LVXZ6OHpxMlNWQnFEMy1UVVl0QnVTWkhyZnl4WFpEMy1pcEktdk5fTHBia01NMkZzd0VUS3YwazRzWTUzLVF0c2FrWkZrQlpWS0xrRkx2REJOSmxUMDhVOGhDYXNuRUk?oc=5",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-28T20:12:42+00:00",
+      "published": "",
+      "url": "https://m.medicaltimes.com/News/NewsView.html?ID=1170874",
+      "query": "HLB FDA"
+    },
+    {
+      "title": "HLB그룹 진양곤 의장, HLB이노베이션 주식 추가 매…-증권플러스 - 증권플러스",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wRmJZd2F6QmJ0N0NGR3hVWGlzcks2a0EteS1LQjNBVmdfTW9yUU8yTUI2TUlaaERTeE14cGlfOUJYUDJzWEYxQjVBY0h6YzJvb3pBb3NYSQ?oc=5",
+      "source": "증권플러스",
+      "pubDate": "2026-12-27T14:04:00+00:00",
+      "published": "",
+      "url": "https://newsroom.stockplus.com/news/16715268",
+      "query": "HLB이노베이션"
     },
     {
       "title": "HLB제약·HLB글로벌, 대한민국 강소기업대상 수상 - 메디포뉴스",
@@ -28,8 +64,8 @@
       "query": "신화어드밴스"
     }
   ],
-  "fetchedAt": "2026-12-29T02:20:49.330096+00:00",
-  "count": 3,
+  "fetchedAt": "2026-12-29T09:52:49.808299+00:00",
+  "count": 7,
   "dates": {
     "CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ": {
       "checkedAt": "2026-12-24T01:17:24.298149+00:00",
@@ -375,6 +411,52 @@
       "title": "HLB테라퓨틱스, 조달청과 코로나19 백신 보관·유통 계약 - 약업신문",
       "url": "http://m.yakup.com/news/index.html?mode=view&pmode=&cat=12&cat2=&cat3=&nid=304044&num_start=22828",
       "published": "2024-12-18T21:00:00+00:00"
+    },
+    "CBMie0FVX3lxTE1LaTZ5MW5Ydk8xSnJ4bmthSkZNSTFoYlpqLVR5dWdtNldESXJ4WkNpNnZ6SDQwUnE5MFBDWmxOYWZoOHNhd3J4VTh2QUhfY1d4Y1BzZUI3WmkyQlltVkdlVzZxbUtXTzQxR1RLd2lMZU1qSTk3eE5rNE5aNA": {
+      "checkedAt": "2026-12-29T09:52:15.124752+00:00",
+      "title": "HLB글로벌, 계열사 오리지널아카이브 지분 51.00% 41억원에 취득 - 디지털투데이",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=726148",
+      "published": "2026-12-29T07:41:07+00:00"
+    },
+    "CBMibEFVX3lxTE5lWEh5d2ttODlKSVZ4aEpvdUI0MkkxNFlFQjlnNER3aDdpaDlsWGFGeks5X0RlV1ktUUl3cDBzR3RSWFBGems2eVN6dkxEUXZRWDJEOUEyb2lzenpfRnN0RVk4UUl4RF9BdTBTNw": {
+      "checkedAt": "2026-12-29T09:52:19.837510+00:00",
+      "title": "HLB글로벌, 오리지널아카이브 지분 51% 취득…금액 41억 원 - 파이낸스투데이",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412766",
+      "published": "2026-12-29T07:37:03+00:00"
+    },
+    "CBMic0FVX3lxTE9kVFRiM281MmZ3d1llU2ZodmhvZl92ZWxaRklHQ21UUy1MaG5yUm43V2NYdW0tTlpIWks2RkdwSXVUSnhKTVBPbUdjYWc0eC05MWM3THhLck9uRWpQTDdPQXhzV09qdUlTUWZ0SmlJM19Kb0k": {
+      "checkedAt": "2026-12-29T09:52:24.407310+00:00",
+      "title": "HLB글로벌, 오리지널아카이브 지분 51% 41억원에 인수 - 데이터투자",
+      "url": "https://www.datatooza.com/article/20261229163632442052ef3477e4_80",
+      "published": "2026-12-29T07:36:32+00:00"
+    },
+    "CBMiW0FVX3lxTFBsRDUtX2NPdWxyYUpwWlg2N1hiWWxiekVsblJCTE1vOTRyQVBxWEZfalNQYWxOeE91MUg2ZWVNWWJ4czhURG5MZnctV3hOc3Q3MlEyMkh6M191RlnSAWBBVV95cUxOSmN5bUtTenhya1Nrei1KaEpybkRlU3M2WUdlOVVSZkVmX1EtQ1dhTmhLNHZFLUtTSkJaZXVOdTVTb0xWTXR3OVpROXNIaWZuYzk0N0pHZTJ4VGdLWWh6LXk": {
+      "checkedAt": "2026-12-29T09:52:28.924538+00:00",
+      "title": "HLB글로벌 \"계열사 오리지널아카이브 주식 41억원에 취득\" - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229148300008",
+      "published": "2026-12-29T07:35:29+00:00"
+    },
+    "CBMic0FVX3lxTE1qalVROUdSSnRsS3UyVV9MbGZvQzFBNUN2THdobUNyQXBmVFpqSkhGT3NvaHM1NlBZVkZ6SmstV2VNM0g3RjRpS1lwY2p0OFBRVzRJdGotV1VJX1hCSmtJN0N6a3c3azB0YVJXT29heE1VWVU": {
+      "checkedAt": "2026-12-29T09:52:32.995169+00:00",
+      "title": "HLB제넥스 등, HLB펩 지분 53.73%로 확대 - 데이터투자",
+      "url": "https://www.datatooza.com/article/20261229132737206652ef390f80_80",
+      "published": "2026-12-29T04:27:37+00:00"
+    },
+    "CBMia0FVX3lxTFBnY1lRWU55eWNDdXVPaDJyMUprZzBMWHNkZVNGY1ZmLWVEaWJVSFpGVEl1ZHd3YUVoN28wUm5PbkFIU1RuVE1zZzFxTnNFZFk4YmFoUEVwbmNZWDNVSUpGekZ0NnJka1R1d25R": {
+      "checkedAt": "2026-12-29T09:52:36.906401+00:00",
+      "title": "시작도 안 한 신약 플랫폼이 5000억?… HLB 합병가치 논란 - 히트뉴스",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82128",
+      "published": "2026-12-29T03:00:00+00:00"
+    },
+    "CBMiZ0FVX3lxTE9LVXZ6OHpxMlNWQnFEMy1UVVl0QnVTWkhyZnl4WFpEMy1pcEktdk5fTHBia01NMkZzd0VUS3YwazRzWTUzLVF0c2FrWkZrQlpWS0xrRkx2REJOSmxUMDhVOGhDYXNuRUk": {
+      "checkedAt": "2026-12-29T09:52:41.237037+00:00",
+      "title": "HLB '리픽투' FDA 넘었다… 담관암 치료제로 '새역사' - 메디칼타임즈",
+      "url": "https://m.medicaltimes.com/News/NewsView.html?ID=1170874"
+    },
+    "CBMiV0FVX3lxTE8wRmJZd2F6QmJ0N0NGR3hVWGlzcks2a0EteS1LQjNBVmdfTW9yUU8yTUI2TUlaaERTeE14cGlfOUJYUDJzWEYxQjVBY0h6YzJvb3pBb3NYSQ": {
+      "checkedAt": "2026-12-29T09:52:46.934480+00:00",
+      "title": "HLB그룹 진양곤 의장, HLB이노베이션 주식 추가 매…-증권플러스 - 증권플러스",
+      "url": "https://newsroom.stockplus.com/news/16715268"
     }
   }
 }
