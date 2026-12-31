@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "title": "HLB이노, 차세대 CAR-T 도전…고용량·후속 치료 가능성 따져보니 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGlCU1dMRmFXbnZwNEZyazk4NW5UOXFhM2xzVEVNYjhiYTRvV0g5ZFFBcFpkWFprM3VOMkJEQzNCOUVEc2g4RWFUMUhCejNlZlppLWhRWmJOMU5qQ2xMczNzTkRnTWFXa0tkNm8wbzllWlJua2pKbHk5TF91WXkydw?oc=5",
+      "source": "이데일리",
+      "pubDate": "2026-12-30T23:01:02+00:00",
+      "published": "",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01843366645684096&mediaCodeNo=257",
+      "query": "HLB 임상"
+    },
+    {
       "title": "HLB바이오스텝, 에이치엘비바이오코드 흡수합병 승인 - 데이터투자",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ga1ZIQ25zWWlDa3F2SVJlbWQ2SHA2Sk9ISW5EYjQzZG9RbDR6eEE0NU5kNGNNMmJvVFJ3eURIeUdVSzI2aUp5bEMza18xQkFjZEpNcTJMc3FQWDQtWG5vREdnYjNNRUhfaEFFUmVMVjVjdnc?oc=5",
       "source": "데이터투자",
@@ -8,15 +17,6 @@
       "published": "2026-12-30T09:34:26+00:00",
       "url": "https://www.datatooza.com/article/20261230183426697552ef33b981_80",
       "query": "HLB바이오스텝"
-    },
-    {
-      "title": "HLB이노베이션, 김범수 보유주식 4,000주에서 4,200주로… 무상증자 반영 - 파이낸스투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtb2luSVp3T1ljclRsQVAxRERhY0IyX1JUVUFTeXBxVHV3cy1YNjZ0RzFYc0duTlEtcjFXRW51dU0yd2NCS3VxOHdkU1dYSW04VmNNZ2xfbkU3Q01DeVNoWmVHUE5xWWtDUnpiQw?oc=5",
-      "source": "파이낸스투데이",
-      "pubDate": "2026-12-30T06:38:46+00:00",
-      "published": "2026-12-30T06:38:46+00:00",
-      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=413206",
-      "query": "HLB이노베이션"
     },
     {
       "title": "HLB 파트너 헝루이, 美 FDA 경고서 29개월 만에 해소 - 메디코파마",
@@ -82,7 +82,7 @@
       "query": "HLB제약"
     }
   ],
-  "fetchedAt": "2026-12-31T00:08:38.258941+00:00",
+  "fetchedAt": "2026-12-31T07:03:28.334681+00:00",
   "count": 9,
   "dates": {
     "CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ": {
@@ -511,6 +511,11 @@
       "title": "HLB 리보세라닙 위암 3상, 내달 재발·생존 결과 공개…수술 전후 치료 확대 겨냥 - 메디코파마",
       "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71141",
       "published": "2026-12-29T23:15:46+00:00"
+    },
+    "CBMigAFBVV95cUxQMGlCU1dMRmFXbnZwNEZyazk4NW5UOXFhM2xzVEVNYjhiYTRvV0g5ZFFBcFpkWFprM3VOMkJEQzNCOUVEc2g4RWFUMUhCejNlZlppLWhRWmJOMU5qQ2xMczNzTkRnTWFXa0tkNm8wbzllWlJua2pKbHk5TF91WXkydw": {
+      "checkedAt": "2026-12-31T07:03:10.585321+00:00",
+      "title": "HLB이노, 차세대 CAR-T 도전…고용량·후속 치료 가능성 따져보니 - 이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01843366645684096&mediaCodeNo=257"
     }
   }
 }
