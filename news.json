@@ -88,20 +88,11 @@
       "pubDate": "2026-12-28T20:12:42+00:00",
       "published": "",
       "url": "https://m.medicaltimes.com/News/NewsView.html?ID=1170874",
-      "query": "HLB FDA"
-    },
-    {
-      "title": "HLB그룹 진양곤 의장, HLB이노베이션 주식 추가 매…-증권플러스 - 증권플러스",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wRmJZd2F6QmJ0N0NGR3hVWGlzcks2a0EteS1LQjNBVmdfTW9yUU8yTUI2TUlaaERTeE14cGlfOUJYUDJzWEYxQjVBY0h6YzJvb3pBb3NYSQ?oc=5",
-      "source": "증권플러스",
-      "pubDate": "2026-12-27T14:04:00+00:00",
-      "published": "",
-      "url": "https://newsroom.stockplus.com/news/16715268",
-      "query": "HLB이노베이션"
+      "query": "HLB 신약"
     }
   ],
-  "fetchedAt": "2027-01-01T18:08:28.551744+00:00",
-  "count": 11,
+  "fetchedAt": "2027-01-01T23:57:31.396397+00:00",
+  "count": 10,
   "dates": {
     "CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ": {
       "checkedAt": "2026-12-24T01:17:24.298149+00:00",
@@ -598,6 +589,12 @@
       "title": "HLB제넥스, 1분기 사상 최대 매출액-영업익 '흑자전환' - 약업닷컴",
       "url": "http://m.yakup.com/news/index.html/favicon.ico?mode=view&pmode=&cat=all&cat2=&cat3=&nid=310108&num_start=23856",
       "published": "2025-05-13T07:20:00+00:00"
+    },
+    "CBMinwFBVV95cUxPS0dPVjFTYlBiWGxQVS1QNlduMzM0YW5rNThkbDc3WVNfV1hyRUpXVWFXQVJsTVAxQlczTWV6NWpJVk14eFpZRnRWYjVOeVk5aHNSSUp1WGN1WHZ4dHhyajFxV2RsYnM4Yk9sT1NxYy1JZk5lLXdxOWJqRms4VzcyT1ZXbTRVMUptaFQtbGFxZVprYnVWbnhjZFltU0dOZmM": {
+      "checkedAt": "2027-01-01T23:57:28.240742+00:00",
+      "title": "HLB이노베이션, 베리스모 ‘SynKIR-110’ 1상 중간결과 AACR서 구두 발표 - 약업닷컴",
+      "url": "http://m.yakup.com/news/index.html?mode=view&pmode=&cat=all&cat2=2&cat3=&nid=326248&num_start=5552",
+      "published": "2026-04-20T23:57:00+00:00"
     }
   }
 }
