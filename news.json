@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "title": "HLB 리픽투, OS 23.7개월 업데이트…상업화 경쟁력 주목 - PRESS9",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53OUc1bHNJNjZkNm1rUTBILTdsUVZSLURHdVFzbVAtTW9YTzNqdVo5WUZDQzhuVlc3dUJwM2RRMXY1a256d3pNR2dHaTZjSl83M2RmMVNrWHlqalBEeXpNQ2czVG1wdw?oc=5",
+      "source": "PRESS9",
+      "pubDate": "2027-01-01T00:00:00+00:00",
+      "published": "2027-01-01T00:00:00+00:00",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=91258",
+      "query": "HLB 임상"
+    },
+    {
       "title": "CDMO 인허가 지원, HLB 합병서류 오류, 46호 국산 신약 경쟁… - 히트뉴스",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mRWVucDVpVXpraHB4RThTNzFKaVhQNmdBZDlqMkdWTVhZWnJtNmhrTlNpRlNYY04xcDdZd2FXNmJyMGh4UjBtS1owdVRzMFRFU0pVTWIycXhudjlhaV83M0NvTEFXNUNPS3Fr?oc=5",
       "source": "히트뉴스",
@@ -64,8 +73,8 @@
       "query": "HLB 신약"
     }
   ],
-  "fetchedAt": "2026-12-31T21:29:11.057384+00:00",
-  "count": 7,
+  "fetchedAt": "2027-01-01T02:13:38.167240+00:00",
+  "count": 8,
   "dates": {
     "CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ": {
       "checkedAt": "2026-12-24T01:17:24.298149+00:00",
@@ -521,6 +530,12 @@
       "title": "HLB글로벌, 계열사 오리지널아카이브 주식 41억원에 취득 - www.dt.co.kr",
       "url": "https://www.dt.co.kr/article/12103046",
       "published": "2026-12-29T08:07:12+00:00"
+    },
+    "CBMiZkFVX3lxTE53OUc1bHNJNjZkNm1rUTBILTdsUVZSLURHdVFzbVAtTW9YTzNqdVo5WUZDQzhuVlc3dUJwM2RRMXY1a256d3pNR2dHaTZjSl83M2RmMVNrWHlqalBEeXpNQ2czVG1wdw": {
+      "checkedAt": "2027-01-01T02:13:34.277672+00:00",
+      "title": "HLB 리픽투, OS 23.7개월 업데이트…상업화 경쟁력 주목 - PRESS9",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=91258",
+      "published": "2027-01-01T00:00:00+00:00"
     }
   }
 }
