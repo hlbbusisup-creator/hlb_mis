@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "title": "HLB이노베이션 CAR-T 임상서 7명 중 6명 반응…완전관해 5명 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YRUVMeFRvcV9oWG0xSmktOHpsVDU2LW9pZGx2ZWZJdTd4RmtxaE80Qmh3TzlROGstUFRzeFNpaE1uRVpadThlcWR2LTVnYlB0U2IxNFd2QzRqZWswbXdKZHEzNVNlTmpzZ3Fwb2oxOExTT3M?oc=5",
+      "source": "핀포인트뉴스",
+      "pubDate": "2027-01-02T00:14:01+00:00",
+      "published": "2027-01-02T00:14:01+00:00",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519909",
+      "query": "HLB 임상"
+    },
+    {
       "title": "HLB제넥스, 3분기 누적 매출 347억…영업익 83% - 전자신문",
       "link": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxPUUttYk52Y0N1WEZnMUNSb21Mb2U5ZXBOUVZWQ2RYNDc3cElqeG44b0ZYalNHY3hHcDV0ZjZ6TnBMU240WGZKUWE2NGlPRFcycTFRTGJ1WFdndUFPU084NE1lVkpYNXpNLVpwVXBPRHR5amRJZ2xKMjZpN3NMTUxrOHdVTGExQ3lCUWduQ2IybDV6U21haFl4NXozZzNFWTZOTUo5YXpPbk80Q2VzY29XcFdPUnd3VE8yeXItTjQ4eFg5UUsxazYtN2xkR0gxX0tRU2hST2FxcHJlRXE4Vk5PUGlHWjNCY09ab0JVOTVFS3VlR2c0R2hTU1hQdGE4N09WdjBwRTdtQWVnLVFaTTRoeXlBZ21adkNTbVR2Wld1eG1VS2RpN2V0aHczN3IzdFM1MTVReXdIRjkwXzFSSkZNY1UtMzNjcXUtQUFFZHpPMTNLa2ozQlpuempqc1pVNVFPUGNiTVY3VHRCalk3UXRMc2w1MjhxS0pKVFE2eFFocEx6T19HQWM2d0JNMFhVWDgtN3luX3ZSUDgwX191QmdQYl9WNGpxMWNrME1BRndDdTYxeTZ5Q3F6SElLZWtOX3EzNFpWN2FlR0h2MzU2UnZmc1hpY3ZEbGtGb1RfOU5lelozWnFDQXJfVTVKdHd4YVdCRl9ULUM5Qkh1dTlsbVVCYk5xUzBPbmdMRTdrNnRYVDYtWjFUMkxTdFg3ZTNscHUzenl5djBQdFBaLTQ0djl5X2p1TTZIS2NocHAybFBFZDkzOU1LT01Md295bjJkRVRyQmpQVF9kUVN1MnJOSmFfNTc2eVVGQzhSQjJhUnFkTjNrUk9nTm1kQ3dvMDVEVllBRHRENXRiTFZMOXZoWmZwV0d6ZVNsNC0yXzlOSlpsWUxqRFZxZnhITl9ITmpYdlNRY2xRS0lLQmk2c1BvakxvYg?oc=5",
       "source": "전자신문",
@@ -46,15 +55,6 @@
       "query": "HLB제약"
     },
     {
-      "title": "HLB이노, 차세대 CAR-T 도전…고용량·후속 치료 가능성 따져보니 - 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGlCU1dMRmFXbnZwNEZyazk4NW5UOXFhM2xzVEVNYjhiYTRvV0g5ZFFBcFpkWFprM3VOMkJEQzNCOUVEc2g4RWFUMUhCejNlZlppLWhRWmJOMU5qQ2xMczNzTkRnTWFXa0tkNm8wbzllWlJua2pKbHk5TF91WXkydw?oc=5",
-      "source": "이데일리",
-      "pubDate": "2026-12-30T23:01:02+00:00",
-      "published": "",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01843366645684096&mediaCodeNo=257",
-      "query": "HLB 임상"
-    },
-    {
       "title": "HLB 파트너 헝루이, 美 FDA 경고서 29개월 만에 해소 - 메디코파마",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uUnE1UUZ6SDJWeWh1WndQZ2lWYUVQUUdfVVJlakJSdVUyYU11QmV3Q3hvcWJ6YVZwZmJGUEozV0hRSFhrZXhJMDdyZWVSWTBQUUhKdlB2WHplTEpGMXcwS0pEa3BvMzY5S1lNSHkzZnpydw?oc=5",
       "source": "메디코파마",
@@ -88,10 +88,10 @@
       "pubDate": "2026-12-28T20:12:42+00:00",
       "published": "",
       "url": "https://m.medicaltimes.com/News/NewsView.html?ID=1170874",
-      "query": "HLB 신약"
+      "query": "HLB FDA"
     }
   ],
-  "fetchedAt": "2027-01-01T23:57:31.396397+00:00",
+  "fetchedAt": "2027-01-02T05:56:58.267770+00:00",
   "count": 10,
   "dates": {
     "CBMiZkFVX3lxTE56dzEtS2QwYkNxRS10b3dUMHdLcTlQa19vWGI0dEV5ZXdjazNucUcwZlFjSF9ha19MZkNTMWJrTnNXYU8tSmhINUt0MnBXUkMySFJSM3VCbGhlVUpja0xQWm05dzJRUQ": {
@@ -595,6 +595,24 @@
       "title": "HLB이노베이션, 베리스모 ‘SynKIR-110’ 1상 중간결과 AACR서 구두 발표 - 약업닷컴",
       "url": "http://m.yakup.com/news/index.html?mode=view&pmode=&cat=all&cat2=2&cat3=&nid=326248&num_start=5552",
       "published": "2026-04-20T23:57:00+00:00"
+    },
+    "CBMic0FVX3lxTE9YRUVMeFRvcV9oWG0xSmktOHpsVDU2LW9pZGx2ZWZJdTd4RmtxaE80Qmh3TzlROGstUFRzeFNpaE1uRVpadThlcWR2LTVnYlB0U2IxNFd2QzRqZWswbXdKZHEzNVNlTmpzZ3Fwb2oxOExTT3M": {
+      "checkedAt": "2027-01-02T05:56:47.409563+00:00",
+      "title": "HLB이노베이션 CAR-T 임상서 7명 중 6명 반응…완전관해 5명 - 핀포인트뉴스",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519909",
+      "published": "2027-01-02T00:14:01+00:00"
+    },
+    "CBMinwFBVV95cUxNYmE1MnZDM2c1TFRnRk1kXzVZMWNETjRsb1lPRWF2bjBUREt5cjNfOFpaeGNpSE5aMFNIbWUtNUMtbi0wQXlvZnFadzJteUwtWDhjak9FelpRRERCVXU4ZzJTZWJkZC1yWkFfdVdkblhLR1dGR0NhcjJKR19uZjJGX29OVlF3bk1sa3FNYkxQRGZ1aGtkOTE1dkNvNG92cjA": {
+      "checkedAt": "2027-01-02T05:56:51.745025+00:00",
+      "title": "HLB제넥스, 김도연·김의중 대표이사 지분 확대 - 약업신문",
+      "url": "http://m.yakup.com/news/index.html?mode=view&pmode=&cat=all&cat2=&cat3=&nid=321909&num_start=13424",
+      "published": "2026-01-15T14:40:00+00:00"
+    },
+    "CBMizAFBVV95cUxPeE0tNF9UMzRPbTVJTjJzbEN4OURhTkxzbk11R1NTS1hpaHpVa1kxd1g0Tm1aUk9nWDhwd1ZDNU5VYXBORUt0YUozQTJUVnJyMmltWFBRekRaRm5ZeHZGd0RMVjlhX08xRTd6c3FERmFVMmlFNWVaUlM3cUcta2JQSVpTUFVGclZVdVFHZlg1M1NLMkNaazdjX2RBR2pNa0hDdmw3clA4bTQ0UzdiWjFQWlRhNndMTlduT1VaejNGZ0p1UGt2bWtTODAyRjc": {
+      "checkedAt": "2027-01-02T05:56:55.002007+00:00",
+      "title": "HLB제약, 카카오톡 전용 '콴첼 MSM 기획세트' 출시 - 약업닷컴",
+      "url": "http://m.yakup.com/news/index.html/mode=view&cat=14&nid=173738?mode=view&pmode=clist&cat=all&cat2=2&cat3=&nid=292767&num_start=20512",
+      "published": "2024-04-07T23:53:00+00:00"
     }
   }
 }
